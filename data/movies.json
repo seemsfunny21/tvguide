@@ -1,23 +1,17 @@
 {
-  "at": 1795936871914,
-  "schedule_at": 1795936867970,
+  "at": 1795984100010,
+  "schedule_at": 1795984094574,
   "movies": {
-    "[K] Η DC Λεγεώνα από τα Σούπερ - Κατοικίδια (DC League of Super - Pets)|": {
-      "id": 539681,
-      "vote_average": 7.127,
-      "vote_count": 1818,
-      "trailer": "xEbpPP-_1Ig"
-    },
     "[K] Εγώ, ο Απαισιότατος 2 (Despicable me 2)|": {
       "id": 93456,
       "vote_average": 6.951,
-      "vote_count": 12403,
+      "vote_count": 12406,
       "trailer": "EK3j98PHaGM"
     },
     "[K12] Αβάσταχτη Γοητεία (Intolerable Cruelty)|": {
       "id": 11775,
-      "vote_average": 5.966,
-      "vote_count": 1749,
+      "vote_average": 5.965,
+      "vote_count": 1750,
       "trailer": null
     },
     "[K8] Βικτώρια και Αμπντούλ (Victoria & Abdul)|": {
@@ -28,9 +22,15 @@
     },
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
-      "vote_average": 7.147,
-      "vote_count": 7292,
+      "vote_average": 7.148,
+      "vote_count": 7294,
       "trailer": "PXXZx6skXrw"
+    },
+    "[K12] Το Τρένο των Μαχητών (Railroad Tigers)|": {
+      "id": 377447,
+      "vote_average": 6.09,
+      "vote_count": 161,
+      "trailer": "XBiNvekzSIw"
     }
   }
 }
