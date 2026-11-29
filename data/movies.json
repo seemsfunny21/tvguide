@@ -1,6 +1,6 @@
 {
-  "at": 1795895899790,
-  "schedule_at": 1795895895499,
+  "at": 1795936871914,
+  "schedule_at": 1795936867970,
   "movies": {
     "[K] Η DC Λεγεώνα από τα Σούπερ - Κατοικίδια (DC League of Super - Pets)|": {
       "id": 539681,
@@ -10,8 +10,8 @@
     },
     "[K] Εγώ, ο Απαισιότατος 2 (Despicable me 2)|": {
       "id": 93456,
-      "vote_average": 7.0,
-      "vote_count": 12402,
+      "vote_average": 6.951,
+      "vote_count": 12403,
       "trailer": "EK3j98PHaGM"
     },
     "[K12] Αβάσταχτη Γοητεία (Intolerable Cruelty)|": {
@@ -22,9 +22,15 @@
     },
     "[K8] Βικτώρια και Αμπντούλ (Victoria & Abdul)|": {
       "id": 423899,
-      "vote_average": 6.88,
+      "vote_average": 6.9,
       "vote_count": 1238,
       "trailer": "3xo-EP_O5pQ"
+    },
+    "[K12] Γκρέμλινς (Gremlins)|": {
+      "id": 927,
+      "vote_average": 7.147,
+      "vote_count": 7292,
+      "trailer": "PXXZx6skXrw"
     }
   }
 }
