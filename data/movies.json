@@ -1,19 +1,7 @@
 {
-  "at": 1795984100010,
-  "schedule_at": 1795984094574,
+  "at": 1796026351849,
+  "schedule_at": 1796026348638,
   "movies": {
-    "[K] Εγώ, ο Απαισιότατος 2 (Despicable me 2)|": {
-      "id": 93456,
-      "vote_average": 6.951,
-      "vote_count": 12406,
-      "trailer": "EK3j98PHaGM"
-    },
-    "[K12] Αβάσταχτη Γοητεία (Intolerable Cruelty)|": {
-      "id": 11775,
-      "vote_average": 5.965,
-      "vote_count": 1750,
-      "trailer": null
-    },
     "[K8] Βικτώρια και Αμπντούλ (Victoria & Abdul)|": {
       "id": 423899,
       "vote_average": 6.9,
@@ -23,7 +11,7 @@
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
       "vote_average": 7.148,
-      "vote_count": 7294,
+      "vote_count": 7295,
       "trailer": "PXXZx6skXrw"
     },
     "[K12] Το Τρένο των Μαχητών (Railroad Tigers)|": {
@@ -31,6 +19,18 @@
       "vote_average": 6.09,
       "vote_count": 161,
       "trailer": "XBiNvekzSIw"
+    },
+    "[K12] Η Αρπαγή (Taken 2)|": {
+      "id": 82675,
+      "vote_average": 6.371,
+      "vote_count": 7386,
+      "trailer": "otHUjWVgIig"
+    },
+    "[K12] Το Ημερολόγιο ενός Κρατούμενου (The Mauritanian)|": {
+      "id": 644583,
+      "vote_average": 7.387,
+      "vote_count": 1387,
+      "trailer": "N00DwEsSSYU"
     }
   }
 }
