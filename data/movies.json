@@ -1,6 +1,6 @@
 {
-  "at": 1796026351849,
-  "schedule_at": 1796026348638,
+  "at": 1796090207259,
+  "schedule_at": 1796090203666,
   "movies": {
     "[K8] Βικτώρια και Αμπντούλ (Victoria & Abdul)|": {
       "id": 423899,
@@ -10,8 +10,8 @@
     },
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
-      "vote_average": 7.148,
-      "vote_count": 7295,
+      "vote_average": 7.1,
+      "vote_count": 7296,
       "trailer": "PXXZx6skXrw"
     },
     "[K12] Το Τρένο των Μαχητών (Railroad Tigers)|": {
@@ -23,7 +23,7 @@
     "[K12] Η Αρπαγή (Taken 2)|": {
       "id": 82675,
       "vote_average": 6.371,
-      "vote_count": 7386,
+      "vote_count": 7388,
       "trailer": "otHUjWVgIig"
     },
     "[K12] Το Ημερολόγιο ενός Κρατούμενου (The Mauritanian)|": {
@@ -31,6 +31,12 @@
       "vote_average": 7.387,
       "vote_count": 1387,
       "trailer": "N00DwEsSSYU"
+    },
+    "[K12] Συνάντησε τον Τζο Μπλάκ (Meet Joe Black)|": {
+      "id": 297,
+      "vote_average": 7.375,
+      "vote_count": 6080,
+      "trailer": null
     }
   }
 }
