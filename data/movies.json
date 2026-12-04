@@ -1,36 +1,18 @@
 {
-  "at": 1796281793986,
-  "schedule_at": 1796281789089,
+  "at": 1796370762110,
+  "schedule_at": 1796370756457,
   "movies": {
-    "[K12] Το Τρένο των Μαχητών (Railroad Tigers)|": {
-      "id": 377447,
-      "vote_average": 6.09,
-      "vote_count": 161,
-      "trailer": "XBiNvekzSIw"
-    },
-    "[K12] Η Αρπαγή (Taken 2)|": {
-      "id": 82675,
-      "vote_average": 6.371,
-      "vote_count": 7392,
-      "trailer": "otHUjWVgIig"
-    },
-    "[K12] Το Ημερολόγιο ενός Κρατούμενου (The Mauritanian)|": {
-      "id": 644583,
-      "vote_average": 7.387,
-      "vote_count": 1389,
-      "trailer": "N00DwEsSSYU"
-    },
     "[K12] Όταν Συνάντησε τον Μπιλ (Meet Bill)|": {
       "id": 13243,
       "vote_average": 6.049,
       "vote_count": 370,
       "trailer": null
     },
-    "[K12] Συνάντησε τον Τζο Μπλακ (Meet Joe Black)|": {
-      "id": 297,
-      "vote_average": 7.376,
-      "vote_count": 6084,
-      "trailer": null
+    "[K16] Χάρι Μπράουν (Harry Brown)|": {
+      "id": 25941,
+      "vote_average": 6.812,
+      "vote_count": 1246,
+      "trailer": "zA_fB1SbtHQ"
     },
     "[K16] Ο Αταίριαστος (Rumble Fish)|": {
       "id": 232,
@@ -41,19 +23,19 @@
     "[K] Εγώ, ο Απαισιότατος 2 (Despicable me 2)|": {
       "id": 93456,
       "vote_average": 6.951,
-      "vote_count": 12417,
+      "vote_count": 12421,
       "trailer": "EK3j98PHaGM"
     },
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
       "vote_average": 6.465,
-      "vote_count": 7906,
+      "vote_count": 7908,
       "trailer": "oagwBHoh6Rs"
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
-      "vote_average": 7.304,
-      "vote_count": 20231,
+      "vote_average": 7.305,
+      "vote_count": 20237,
       "trailer": "Vso5o11LuGU"
     }
   }
