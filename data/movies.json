@@ -1,13 +1,7 @@
 {
-  "at": 1796370762110,
-  "schedule_at": 1796370756457,
+  "at": 1796417206994,
+  "schedule_at": 1796417203156,
   "movies": {
-    "[K12] Όταν Συνάντησε τον Μπιλ (Meet Bill)|": {
-      "id": 13243,
-      "vote_average": 6.049,
-      "vote_count": 370,
-      "trailer": null
-    },
     "[K16] Χάρι Μπράουν (Harry Brown)|": {
       "id": 25941,
       "vote_average": 6.812,
@@ -23,19 +17,19 @@
     "[K] Εγώ, ο Απαισιότατος 2 (Despicable me 2)|": {
       "id": 93456,
       "vote_average": 6.951,
-      "vote_count": 12421,
+      "vote_count": 12424,
       "trailer": "EK3j98PHaGM"
     },
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
       "vote_average": 6.465,
-      "vote_count": 7908,
+      "vote_count": 7909,
       "trailer": "oagwBHoh6Rs"
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
       "vote_average": 7.305,
-      "vote_count": 20237,
+      "vote_count": 20241,
       "trailer": "Vso5o11LuGU"
     }
   }
