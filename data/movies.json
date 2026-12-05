@@ -1,6 +1,6 @@
 {
-  "at": 1796456378183,
-  "schedule_at": 1796456375354,
+  "at": 1796502374558,
+  "schedule_at": 1796502371281,
   "movies": {
     "[K16] Ο Αταίριαστος (Rumble Fish)|": {
       "id": 232,
@@ -17,13 +17,13 @@
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
       "vote_average": 6.465,
-      "vote_count": 7911,
+      "vote_count": 7912,
       "trailer": "oagwBHoh6Rs"
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
       "vote_average": 7.305,
-      "vote_count": 20243,
+      "vote_count": 20244,
       "trailer": "Vso5o11LuGU"
     }
   }
