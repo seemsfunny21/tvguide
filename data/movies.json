@@ -1,36 +1,36 @@
 {
-  "at": 1796542006446,
-  "schedule_at": 1796542002845,
+  "at": 1796588850946,
+  "schedule_at": 1796588847758,
   "movies": {
-    "[K] Εγώ, ο Απαισιότατος 2 (Despicable me 2)|": {
-      "id": 93456,
-      "vote_average": 6.952,
-      "vote_count": 12427,
-      "trailer": "EK3j98PHaGM"
-    },
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
-      "vote_average": 6.465,
-      "vote_count": 7912,
+      "vote_average": 6.464,
+      "vote_count": 7915,
       "trailer": "oagwBHoh6Rs"
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
       "vote_average": 7.305,
-      "vote_count": 20245,
+      "vote_count": 20249,
       "trailer": "Vso5o11LuGU"
     },
     "[K16] Έπρεπε να Είχες Φύγει (You Should Have Left)|": {
       "id": 514593,
-      "vote_average": 6.075,
-      "vote_count": 1040,
+      "vote_average": 6.073,
+      "vote_count": 1041,
       "trailer": "Bw0-cV_J9q4"
     },
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
       "vote_average": 7.148,
-      "vote_count": 7304,
+      "vote_count": 7306,
       "trailer": "PXXZx6skXrw"
+    },
+    "[K12] Ο Πατέρας (The Father)|": {
+      "id": 600354,
+      "vote_average": 8.087,
+      "vote_count": 3888,
+      "trailer": "g0ox9ExOA1M"
     }
   }
 }
