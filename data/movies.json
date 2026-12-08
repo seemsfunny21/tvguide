@@ -1,6 +1,6 @@
 {
-  "at": 1796630504596,
-  "schedule_at": 1796630500395,
+  "at": 1796694991917,
+  "schedule_at": 1796694987419,
   "movies": {
     "[K16] Έπρεπε να Είχες Φύγει (You Should Have Left)|": {
       "id": 514593,
@@ -11,13 +11,13 @@
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
       "vote_average": 7.148,
-      "vote_count": 7307,
+      "vote_count": 7312,
       "trailer": "PXXZx6skXrw"
     },
     "[K12] Ο Πατέρας (The Father)|": {
       "id": 600354,
-      "vote_average": 8.087,
-      "vote_count": 3889,
+      "vote_average": 8.088,
+      "vote_count": 3892,
       "trailer": "g0ox9ExOA1M"
     },
     "[K16] Τελευταία Κραυγή (The New Daughter)|": {
@@ -28,8 +28,8 @@
     },
     "[K16]  Ο Άνθρωπος από το Βορρά (The Northman)|": {
       "id": 639933,
-      "vote_average": 7.022,
-      "vote_count": 5462,
+      "vote_average": 7.021,
+      "vote_count": 5466,
       "trailer": "6WrpvCmv0hk"
     }
   }
