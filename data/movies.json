@@ -1,6 +1,6 @@
 {
-  "at": 1796694991917,
-  "schedule_at": 1796694987419,
+  "at": 1796753800469,
+  "schedule_at": 1796753796242,
   "movies": {
     "[K16] Έπρεπε να Είχες Φύγει (You Should Have Left)|": {
       "id": 514593,
@@ -11,7 +11,7 @@
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
       "vote_average": 7.148,
-      "vote_count": 7312,
+      "vote_count": 7313,
       "trailer": "PXXZx6skXrw"
     },
     "[K12] Ο Πατέρας (The Father)|": {
@@ -28,8 +28,8 @@
     },
     "[K16]  Ο Άνθρωπος από το Βορρά (The Northman)|": {
       "id": 639933,
-      "vote_average": 7.021,
-      "vote_count": 5466,
+      "vote_average": 7.0,
+      "vote_count": 5467,
       "trailer": "6WrpvCmv0hk"
     }
   }
