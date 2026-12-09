@@ -1,23 +1,23 @@
 {
-  "at": 1796788076997,
-  "schedule_at": 1796788072753,
+  "at": 1796849470548,
+  "schedule_at": 1796849464730,
   "movies": {
     "[K16] Έπρεπε να Είχες Φύγει (You Should Have Left)|": {
       "id": 514593,
-      "vote_average": 6.073,
-      "vote_count": 1041,
+      "vote_average": 6.075,
+      "vote_count": 1042,
       "trailer": "Bw0-cV_J9q4"
     },
     "[K12] Γκρέμλινς (Gremlins)|": {
       "id": 927,
       "vote_average": 7.1,
-      "vote_count": 7313,
+      "vote_count": 7314,
       "trailer": "PXXZx6skXrw"
     },
     "[K12] Ο Πατέρας (The Father)|": {
       "id": 600354,
       "vote_average": 8.088,
-      "vote_count": 3895,
+      "vote_count": 3896,
       "trailer": "g0ox9ExOA1M"
     },
     "[K16] Τελευταία Κραυγή (The New Daughter)|": {
@@ -28,8 +28,8 @@
     },
     "[K16]  Ο Άνθρωπος από το Βορρά (The Northman)|": {
       "id": 639933,
-      "vote_average": 7.02,
-      "vote_count": 5469,
+      "vote_average": 7.021,
+      "vote_count": 5470,
       "trailer": "6WrpvCmv0hk"
     },
     "[K12] Η Μέρα της Επιστροφής μου (The Mercy)|": {
@@ -37,6 +37,18 @@
       "vote_average": 5.911,
       "vote_count": 314,
       "trailer": "ToN2G3K5pOE"
+    },
+    "[K8] Μαγικά Φίλτρα (Practical Magic)|": {
+      "id": 6435,
+      "vote_average": 6.836,
+      "vote_count": 2173,
+      "trailer": "R7uixLkpjPs"
+    },
+    "[K12] Οι Μαχητές των Δρόμων 6 (Fast & Furious 6)|": {
+      "id": 82992,
+      "vote_average": 6.811,
+      "vote_count": 11542,
+      "trailer": "-1ysq_lKovg"
     }
   }
 }
