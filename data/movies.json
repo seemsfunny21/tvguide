@@ -1,41 +1,29 @@
 {
-  "at": 1796912750599,
-  "schedule_at": 1796912746295,
+  "at": 1796980412086,
+  "schedule_at": 1796980406489,
   "movies": {
-    "[K12] Ο Πατέρας (The Father)|": {
-      "id": 600354,
-      "vote_average": 8.088,
-      "vote_count": 3899,
-      "trailer": "g0ox9ExOA1M"
-    },
-    "[K16] Τελευταία Κραυγή (The New Daughter)|": {
-      "id": 37534,
-      "vote_average": 5.3,
-      "vote_count": 402,
-      "trailer": "8a2rBUA7hrA"
-    },
-    "[K16]  Ο Άνθρωπος από το Βορρά (The Northman)|": {
-      "id": 639933,
-      "vote_average": 7.021,
-      "vote_count": 5472,
-      "trailer": "6WrpvCmv0hk"
-    },
     "[K12] Η Μέρα της Επιστροφής μου (The Mercy)|": {
       "id": 414001,
       "vote_average": 5.911,
       "vote_count": 314,
       "trailer": "ToN2G3K5pOE"
     },
+    "[K16]  Ο Άνθρωπος από το Βορρά (The Northman)|": {
+      "id": 639933,
+      "vote_average": 7.021,
+      "vote_count": 5474,
+      "trailer": "6WrpvCmv0hk"
+    },
     "[K8] Μαγικά Φίλτρα (Practical Magic)|": {
       "id": 6435,
-      "vote_average": 6.836,
-      "vote_count": 2173,
+      "vote_average": 6.835,
+      "vote_count": 2175,
       "trailer": "R7uixLkpjPs"
     },
     "[K12] Οι Μαχητές των Δρόμων 6 (Fast & Furious 6)|": {
       "id": 82992,
       "vote_average": 6.811,
-      "vote_count": 11543,
+      "vote_count": 11547,
       "trailer": "-1ysq_lKovg"
     },
     "[K] Το Μαγικό Χαλί (Up and Away)|": {
@@ -46,15 +34,33 @@
     },
     "[K] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
       "id": 637693,
-      "vote_average": 7.218,
+      "vote_average": 7.2,
       "vote_count": 597,
       "trailer": null
     },
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
       "vote_average": 6.464,
-      "vote_count": 7924,
+      "vote_count": 7925,
       "trailer": "oagwBHoh6Rs"
+    },
+    "[K12] Κατ' Οίκον Παρενόχληση (Domestic Disturbance)|": {
+      "id": 11456,
+      "vote_average": 5.77,
+      "vote_count": 494,
+      "trailer": "NZo72VgUAik"
+    },
+    "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
+      "id": 177677,
+      "vote_average": 7.228,
+      "vote_count": 10178,
+      "trailer": "F-qBD17wwrQ"
+    },
+    "[K8] Το Ξύπνημα της Τίγρης (The Tiger Rising)|": {
+      "id": 793269,
+      "vote_average": 5.4,
+      "vote_count": 38,
+      "trailer": "uA-bhno_0XI"
     }
   }
 }
