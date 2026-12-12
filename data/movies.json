@@ -1,6 +1,6 @@
 {
-  "at": 1797054650845,
-  "schedule_at": 1797054645192,
+  "at": 1797113092567,
+  "schedule_at": 1797113087175,
   "movies": {
     "[K12] Η Μέρα της Επιστροφής μου (The Mercy)|": {
       "id": 414001,
@@ -17,13 +17,13 @@
     "[K8] Μαγικά Φίλτρα (Practical Magic)|": {
       "id": 6435,
       "vote_average": 6.835,
-      "vote_count": 2177,
+      "vote_count": 2180,
       "trailer": "R7uixLkpjPs"
     },
     "[K12] Οι Μαχητές των Δρόμων 6 (Fast & Furious 6)|": {
       "id": 82992,
       "vote_average": 6.811,
-      "vote_count": 11548,
+      "vote_count": 11549,
       "trailer": "-1ysq_lKovg"
     },
     "[K] Το Μαγικό Χαλί (Up and Away)|": {
@@ -40,8 +40,8 @@
     },
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
-      "vote_average": 6.464,
-      "vote_count": 7926,
+      "vote_average": 6.463,
+      "vote_count": 7927,
       "trailer": "oagwBHoh6Rs"
     },
     "[K12] Κατ' Οίκον Παρενόχληση (Domestic Disturbance)|": {
@@ -52,8 +52,8 @@
     },
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
       "id": 177677,
-      "vote_average": 7.228,
-      "vote_count": 10181,
+      "vote_average": 7.2,
+      "vote_count": 10183,
       "trailer": "F-qBD17wwrQ"
     },
     "[K8] Το Ξύπνημα της Τίγρης (The Tiger Rising)|": {
