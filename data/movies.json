@@ -1,29 +1,17 @@
 {
-  "at": 1797113092567,
-  "schedule_at": 1797113087175,
+  "at": 1797168180503,
+  "schedule_at": 1797168177119,
   "movies": {
-    "[K12] Η Μέρα της Επιστροφής μου (The Mercy)|": {
-      "id": 414001,
-      "vote_average": 5.911,
-      "vote_count": 314,
-      "trailer": "ToN2G3K5pOE"
-    },
-    "[K16]  Ο Άνθρωπος από το Βορρά (The Northman)|": {
-      "id": 639933,
-      "vote_average": 7.022,
-      "vote_count": 5478,
-      "trailer": "6WrpvCmv0hk"
-    },
     "[K8] Μαγικά Φίλτρα (Practical Magic)|": {
       "id": 6435,
-      "vote_average": 6.835,
-      "vote_count": 2180,
+      "vote_average": 6.831,
+      "vote_count": 2186,
       "trailer": "R7uixLkpjPs"
     },
     "[K12] Οι Μαχητές των Δρόμων 6 (Fast & Furious 6)|": {
       "id": 82992,
       "vote_average": 6.811,
-      "vote_count": 11549,
+      "vote_count": 11551,
       "trailer": "-1ysq_lKovg"
     },
     "[K] Το Μαγικό Χαλί (Up and Away)|": {
@@ -41,7 +29,7 @@
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
       "vote_average": 6.463,
-      "vote_count": 7927,
+      "vote_count": 7930,
       "trailer": "oagwBHoh6Rs"
     },
     "[K12] Κατ' Οίκον Παρενόχληση (Domestic Disturbance)|": {
@@ -52,8 +40,8 @@
     },
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
       "id": 177677,
-      "vote_average": 7.2,
-      "vote_count": 10183,
+      "vote_average": 7.228,
+      "vote_count": 10189,
       "trailer": "F-qBD17wwrQ"
     },
     "[K8] Το Ξύπνημα της Τίγρης (The Tiger Rising)|": {
