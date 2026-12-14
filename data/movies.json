@@ -1,35 +1,11 @@
 {
-  "at": 1797168180503,
-  "schedule_at": 1797168177119,
+  "at": 1797234601851,
+  "schedule_at": 1797234597160,
   "movies": {
-    "[K8] Μαγικά Φίλτρα (Practical Magic)|": {
-      "id": 6435,
-      "vote_average": 6.831,
-      "vote_count": 2186,
-      "trailer": "R7uixLkpjPs"
-    },
-    "[K12] Οι Μαχητές των Δρόμων 6 (Fast & Furious 6)|": {
-      "id": 82992,
-      "vote_average": 6.811,
-      "vote_count": 11551,
-      "trailer": "-1ysq_lKovg"
-    },
-    "[K] Το Μαγικό Χαλί (Up and Away)|": {
-      "id": 490594,
-      "vote_average": 6.1,
-      "vote_count": 46,
-      "trailer": null
-    },
-    "[K] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
-      "id": 637693,
-      "vote_average": 7.2,
-      "vote_count": 597,
-      "trailer": null
-    },
     "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
       "id": 324852,
       "vote_average": 6.463,
-      "vote_count": 7930,
+      "vote_count": 7934,
       "trailer": "oagwBHoh6Rs"
     },
     "[K12] Κατ' Οίκον Παρενόχληση (Domestic Disturbance)|": {
@@ -41,7 +17,7 @@
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
       "id": 177677,
       "vote_average": 7.228,
-      "vote_count": 10189,
+      "vote_count": 10193,
       "trailer": "F-qBD17wwrQ"
     },
     "[K8] Το Ξύπνημα της Τίγρης (The Tiger Rising)|": {
@@ -49,6 +25,24 @@
       "vote_average": 5.4,
       "vote_count": 38,
       "trailer": "uA-bhno_0XI"
+    },
+    "[K12] Η Κληρονομιά του Μπορν (The Bourne Legacy)|": {
+      "id": 49040,
+      "vote_average": 6.259,
+      "vote_count": 6424,
+      "trailer": "43WTCO8-C4w"
+    },
+    "[K16] Ου Φονεύσεις (Righteous Kill)|": {
+      "id": 13389,
+      "vote_average": 5.874,
+      "vote_count": 1438,
+      "trailer": "1kRShW-XMRs"
+    },
+    "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
+      "id": 553604,
+      "vote_average": 6.447,
+      "vote_count": 1991,
+      "trailer": "_TLtcw7ixRc"
     }
   }
 }
