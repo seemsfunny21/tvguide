@@ -1,35 +1,11 @@
 {
-  "at": 1797234601851,
-  "schedule_at": 1797234597160,
+  "at": 1797328954323,
+  "schedule_at": 1797328950872,
   "movies": {
-    "[K] Εγώ, ο Απαισιότατος 3 (Despicable me 3)|": {
-      "id": 324852,
-      "vote_average": 6.463,
-      "vote_count": 7934,
-      "trailer": "oagwBHoh6Rs"
-    },
-    "[K12] Κατ' Οίκον Παρενόχληση (Domestic Disturbance)|": {
-      "id": 11456,
-      "vote_average": 5.77,
-      "vote_count": 494,
-      "trailer": "NZo72VgUAik"
-    },
-    "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
-      "id": 177677,
-      "vote_average": 7.228,
-      "vote_count": 10193,
-      "trailer": "F-qBD17wwrQ"
-    },
-    "[K8] Το Ξύπνημα της Τίγρης (The Tiger Rising)|": {
-      "id": 793269,
-      "vote_average": 5.4,
-      "vote_count": 38,
-      "trailer": "uA-bhno_0XI"
-    },
     "[K12] Η Κληρονομιά του Μπορν (The Bourne Legacy)|": {
       "id": 49040,
       "vote_average": 6.259,
-      "vote_count": 6424,
+      "vote_count": 6425,
       "trailer": "43WTCO8-C4w"
     },
     "[K16] Ου Φονεύσεις (Righteous Kill)|": {
