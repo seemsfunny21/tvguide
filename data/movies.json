@@ -1,11 +1,11 @@
 {
-  "at": 1797400500572,
-  "schedule_at": 1797400497251,
+  "at": 1797441013345,
+  "schedule_at": 1797441009455,
   "movies": {
     "[K12] Η Κληρονομιά του Μπορν (The Bourne Legacy)|": {
       "id": 49040,
       "vote_average": 6.259,
-      "vote_count": 6427,
+      "vote_count": 6428,
       "trailer": "43WTCO8-C4w"
     },
     "[K16] Ου Φονεύσεις (Righteous Kill)|": {
@@ -16,8 +16,8 @@
     },
     "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
       "id": 553604,
-      "vote_average": 6.447,
-      "vote_count": 1991,
+      "vote_average": 6.446,
+      "vote_count": 1992,
       "trailer": "_TLtcw7ixRc"
     },
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
