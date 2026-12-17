@@ -1,11 +1,11 @@
 {
-  "at": 1797465709410,
-  "schedule_at": 1797465704180,
+  "at": 1797486451471,
+  "schedule_at": 1797486445291,
   "movies": {
     "[K12] Η Κληρονομιά του Μπορν (The Bourne Legacy)|": {
       "id": 49040,
       "vote_average": 6.259,
-      "vote_count": 6428,
+      "vote_count": 6429,
       "trailer": "43WTCO8-C4w"
     },
     "[K16] Ου Φονεύσεις (Righteous Kill)|": {
@@ -35,8 +35,14 @@
     "[K] Οι Απίθανοι (The Incredibles)|": {
       "id": 9806,
       "vote_average": 7.731,
-      "vote_count": 19685,
+      "vote_count": 19686,
       "trailer": null
+    },
+    "[K16] Τελευταία Κραυγή (The New Daughter)|": {
+      "id": 37534,
+      "vote_average": 5.355,
+      "vote_count": 404,
+      "trailer": "8a2rBUA7hrA"
     }
   }
 }
