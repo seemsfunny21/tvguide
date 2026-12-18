@@ -1,25 +1,7 @@
 {
-  "at": 1797544863415,
-  "schedule_at": 1797544856885,
+  "at": 1797570975735,
+  "schedule_at": 1797570970143,
   "movies": {
-    "[K12] Η Κληρονομιά του Μπορν (The Bourne Legacy)|": {
-      "id": 49040,
-      "vote_average": 6.259,
-      "vote_count": 6429,
-      "trailer": "43WTCO8-C4w"
-    },
-    "[K16] Ου Φονεύσεις (Righteous Kill)|": {
-      "id": 13389,
-      "vote_average": 5.874,
-      "vote_count": 1438,
-      "trailer": "1kRShW-XMRs"
-    },
-    "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
-      "id": 553604,
-      "vote_average": 6.448,
-      "vote_count": 1993,
-      "trailer": "_TLtcw7ixRc"
-    },
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
       "id": 177677,
       "vote_average": 7.228,
@@ -35,7 +17,7 @@
     "[K] Οι Απίθανοι (The Incredibles)|": {
       "id": 9806,
       "vote_average": 7.73,
-      "vote_count": 19688,
+      "vote_count": 19691,
       "trailer": null
     },
     "[K16] Τελευταία Κραυγή (The New Daughter)|": {
