@@ -1,17 +1,17 @@
 {
-  "at": 1797597535952,
-  "schedule_at": 1797597531531,
+  "at": 1797630972997,
+  "schedule_at": 1797630966551,
   "movies": {
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
       "id": 177677,
-      "vote_average": 7.2,
+      "vote_average": 7.228,
       "vote_count": 10202,
       "trailer": "F-qBD17wwrQ"
     },
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
       "id": 2642,
-      "vote_average": 6.361,
-      "vote_count": 2329,
+      "vote_average": 6.36,
+      "vote_count": 2331,
       "trailer": null
     },
     "[K] Οι Απίθανοι (The Incredibles)|": {
@@ -25,6 +25,12 @@
       "vote_average": 5.367,
       "vote_count": 405,
       "trailer": "8a2rBUA7hrA"
+    },
+    "[K12] Τρελή από Έρωτα - Μπρίτζετ Τζόουνς: Η Επιστροφή (Bridget Jones: Mad About the Boy)|": {
+      "id": 1272149,
+      "vote_average": 6.318,
+      "vote_count": 627,
+      "trailer": "7sSNobjiep4"
     }
   }
 }
