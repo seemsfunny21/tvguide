@@ -1,11 +1,11 @@
 {
-  "at": 1797656698329,
-  "schedule_at": 1797656692507,
+  "at": 1797681520001,
+  "schedule_at": 1797681516034,
   "movies": {
     "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
       "id": 177677,
-      "vote_average": 7.228,
-      "vote_count": 10203,
+      "vote_average": 7.227,
+      "vote_count": 10205,
       "trailer": "F-qBD17wwrQ"
     },
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
@@ -17,7 +17,7 @@
     "[K] Οι Απίθανοι (The Incredibles)|": {
       "id": 9806,
       "vote_average": 7.73,
-      "vote_count": 19694,
+      "vote_count": 19695,
       "trailer": null
     },
     "[K16] Τελευταία Κραυγή (The New Daughter)|": {
