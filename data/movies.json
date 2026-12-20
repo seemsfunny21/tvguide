@@ -1,17 +1,11 @@
 {
-  "at": 1797787063657,
-  "schedule_at": 1797787057323,
+  "at": 1797802397707,
+  "schedule_at": 1797802389974,
   "movies": {
-    "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
-      "id": 2642,
-      "vote_average": 6.36,
-      "vote_count": 2333,
-      "trailer": null
-    },
     "[K] Οι Απίθανοι (The Incredibles)|": {
       "id": 9806,
       "vote_average": 7.73,
-      "vote_count": 19697,
+      "vote_count": 19699,
       "trailer": null
     },
     "[K16] Τελευταία Κραυγή (The New Daughter)|": {
@@ -43,6 +37,24 @@
       "vote_average": 6.448,
       "vote_count": 1994,
       "trailer": "_TLtcw7ixRc"
+    },
+    "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
+      "id": 1386503,
+      "vote_average": 5.818,
+      "vote_count": 11,
+      "trailer": null
+    },
+    "[K8] Ο Εφευρέτης των Χριστουγέννων (The Man who Invented Christmas)|": {
+      "id": 450322,
+      "vote_average": 6.851,
+      "vote_count": 914,
+      "trailer": "nx3ctBjG6yI"
+    },
+    "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
+      "id": 509,
+      "vote_average": 7.257,
+      "vote_count": 7055,
+      "trailer": "sn-m50RUf_Q"
     }
   }
 }
