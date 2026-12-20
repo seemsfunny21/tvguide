@@ -1,13 +1,7 @@
 {
-  "at": 1797714834818,
-  "schedule_at": 1797714829596,
+  "at": 1797742495202,
+  "schedule_at": 1797742488402,
   "movies": {
-    "[K12] Επικίνδυνη Αποστολή: Μυστικό Έθνος (Mission: Impossible - Rogue Nation)|": {
-      "id": 177677,
-      "vote_average": 7.227,
-      "vote_count": 10206,
-      "trailer": "F-qBD17wwrQ"
-    },
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
       "id": 2642,
       "vote_average": 6.36,
@@ -37,6 +31,18 @@
       "vote_average": 6.287,
       "vote_count": 5201,
       "trailer": "V9cPxenX1-0"
+    },
+    "[K12] Οι Δώδεκα Πίθηκοι (Twelve Monkeys)|": {
+      "id": 63,
+      "vote_average": 7.617,
+      "vote_count": 9671,
+      "trailer": "Xwh1xBzsc1Q"
+    },
+    "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
+      "id": 553604,
+      "vote_average": 6.448,
+      "vote_count": 1994,
+      "trailer": "_TLtcw7ixRc"
     }
   }
 }
