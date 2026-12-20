@@ -1,11 +1,11 @@
 {
-  "at": 1797768467557,
-  "schedule_at": 1797768462060,
+  "at": 1797787063657,
+  "schedule_at": 1797787057323,
   "movies": {
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
       "id": 2642,
       "vote_average": 6.36,
-      "vote_count": 2332,
+      "vote_count": 2333,
       "trailer": null
     },
     "[K] Οι Απίθανοι (The Incredibles)|": {
@@ -23,7 +23,7 @@
     "[K12] Τρελή από Έρωτα - Μπρίτζετ Τζόουνς: Η Επιστροφή (Bridget Jones: Mad About the Boy)|": {
       "id": 1272149,
       "vote_average": 6.318,
-      "vote_count": 627,
+      "vote_count": 628,
       "trailer": "7sSNobjiep4"
     },
     "[K12] Ο Κυνηγός: Η Μάχη του Χειμώνα (The Huntsman: Winter's War)|": {
@@ -35,7 +35,7 @@
     "[K12] Οι Δώδεκα Πίθηκοι (Twelve Monkeys)|": {
       "id": 63,
       "vote_average": 7.616,
-      "vote_count": 9673,
+      "vote_count": 9675,
       "trailer": "Xwh1xBzsc1Q"
     },
     "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
