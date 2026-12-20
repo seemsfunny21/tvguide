@@ -1,6 +1,6 @@
 {
-  "at": 1797742495202,
-  "schedule_at": 1797742488402,
+  "at": 1797768467557,
+  "schedule_at": 1797768462060,
   "movies": {
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
       "id": 2642,
@@ -11,7 +11,7 @@
     "[K] Οι Απίθανοι (The Incredibles)|": {
       "id": 9806,
       "vote_average": 7.73,
-      "vote_count": 19696,
+      "vote_count": 19697,
       "trailer": null
     },
     "[K16] Τελευταία Κραυγή (The New Daughter)|": {
@@ -34,8 +34,8 @@
     },
     "[K12] Οι Δώδεκα Πίθηκοι (Twelve Monkeys)|": {
       "id": 63,
-      "vote_average": 7.617,
-      "vote_count": 9671,
+      "vote_average": 7.616,
+      "vote_count": 9673,
       "trailer": "Xwh1xBzsc1Q"
     },
     "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
