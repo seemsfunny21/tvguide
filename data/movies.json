@@ -1,10 +1,10 @@
 {
-  "at": 1797899408362,
-  "schedule_at": 1797899399467,
+  "at": 1797947768322,
+  "schedule_at": 1797947761514,
   "movies": {
     "[K12] Τρελή από Έρωτα - Μπρίτζετ Τζόουνς: Η Επιστροφή (Bridget Jones: Mad About the Boy)|": {
       "id": 1272149,
-      "vote_average": 6.3,
+      "vote_average": 6.318,
       "vote_count": 628,
       "trailer": "7sSNobjiep4"
     },
@@ -46,14 +46,14 @@
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
-      "vote_average": 7.304,
-      "vote_count": 20299,
+      "vote_average": 7.3,
+      "vote_count": 20303,
       "trailer": "Vso5o11LuGU"
     },
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
-      "vote_average": 7.449,
-      "vote_count": 14194,
+      "vote_average": 7.4,
+      "vote_count": 14196,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
@@ -64,9 +64,27 @@
     },
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
       "id": 345,
-      "vote_average": 7.5,
-      "vote_count": 7593,
+      "vote_average": 7.48,
+      "vote_count": 7598,
       "trailer": "qku0sbMkFZo"
+    },
+    "[K] Μπάτε Σκύλοι Αλέστε 2 (The Secret Life of Pets 2)|": {
+      "id": 412117,
+      "vote_average": 6.941,
+      "vote_count": 3499,
+      "trailer": "mYocfuqu2A8"
+    },
+    "[K] Το Μαγικό Χαλί (Up and Away)|": {
+      "id": 490594,
+      "vote_average": 6.1,
+      "vote_count": 46,
+      "trailer": null
+    },
+    "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
+      "id": 20352,
+      "vote_average": 7.265,
+      "vote_count": 16708,
+      "trailer": "zzCZ1W_CUoI"
     }
   }
 }
