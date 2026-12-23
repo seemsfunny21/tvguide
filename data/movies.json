@@ -1,6 +1,6 @@
 {
-  "at": 1797980506586,
-  "schedule_at": 1797980494697,
+  "at": 1798005396401,
+  "schedule_at": 1798005387914,
   "movies": {
     "[K12] Ο Κυνηγός: Η Μάχη του Χειμώνα (The Huntsman: Winter's War)|": {
       "id": 290595,
@@ -11,13 +11,13 @@
     "[K12] Οι Δώδεκα Πίθηκοι (Twelve Monkeys)|": {
       "id": 63,
       "vote_average": 7.616,
-      "vote_count": 9681,
+      "vote_count": 9683,
       "trailer": "Xwh1xBzsc1Q"
     },
     "[K12] Έντιμος Κλέφτης (Honest Thief)|": {
       "id": 553604,
       "vote_average": 6.446,
-      "vote_count": 1996,
+      "vote_count": 1997,
       "trailer": "_TLtcw7ixRc"
     },
     "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
@@ -58,7 +58,7 @@
     },
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
       "id": 345,
-      "vote_average": 7.48,
+      "vote_average": 7.5,
       "vote_count": 7599,
       "trailer": "qku0sbMkFZo"
     },
@@ -77,7 +77,7 @@
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
       "vote_average": 7.265,
-      "vote_count": 16710,
+      "vote_count": 16713,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
@@ -89,7 +89,7 @@
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
       "vote_average": 6.73,
-      "vote_count": 7269,
+      "vote_count": 7271,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -100,8 +100,8 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.746,
-      "vote_count": 7451,
+      "vote_average": 7.747,
+      "vote_count": 7452,
       "trailer": "5DEdq57E5ls"
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
@@ -109,6 +109,18 @@
       "vote_average": 5.803,
       "vote_count": 1344,
       "trailer": null
+    },
+    "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
+      "id": 2642,
+      "vote_average": 6.36,
+      "vote_count": 2334,
+      "trailer": null
+    },
+    "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
+      "id": 740844,
+      "vote_average": 6.0,
+      "vote_count": 62,
+      "trailer": "82OZ_JxyVhs"
     }
   }
 }
