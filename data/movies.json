@@ -1,11 +1,11 @@
 {
-  "at": 1798005396401,
-  "schedule_at": 1798005387914,
+  "at": 1798033328591,
+  "schedule_at": 1798033317187,
   "movies": {
     "[K12] Ο Κυνηγός: Η Μάχη του Χειμώνα (The Huntsman: Winter's War)|": {
       "id": 290595,
       "vote_average": 6.288,
-      "vote_count": 5202,
+      "vote_count": 5203,
       "trailer": "V9cPxenX1-0"
     },
     "[K12] Οι Δώδεκα Πίθηκοι (Twelve Monkeys)|": {
@@ -41,19 +41,19 @@
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
       "vote_average": 7.304,
-      "vote_count": 20307,
+      "vote_count": 20308,
       "trailer": "Vso5o11LuGU"
     },
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
-      "vote_average": 7.448,
-      "vote_count": 14197,
+      "vote_average": 7.449,
+      "vote_count": 14199,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.861,
-      "vote_count": 972,
+      "vote_average": 5.862,
+      "vote_count": 973,
       "trailer": null
     },
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
@@ -64,8 +64,8 @@
     },
     "[K] Μπάτε Σκύλοι Αλέστε 2 (The Secret Life of Pets 2)|": {
       "id": 412117,
-      "vote_average": 6.939,
-      "vote_count": 3502,
+      "vote_average": 6.938,
+      "vote_count": 3503,
       "trailer": "mYocfuqu2A8"
     },
     "[K] Το Μαγικό Χαλί (Up and Away)|": {
@@ -77,7 +77,7 @@
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
       "vote_average": 7.265,
-      "vote_count": 16713,
+      "vote_count": 16714,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
@@ -89,7 +89,7 @@
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
       "vote_average": 6.73,
-      "vote_count": 7271,
+      "vote_count": 7272,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -100,14 +100,14 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.747,
-      "vote_count": 7452,
+      "vote_average": 7.746,
+      "vote_count": 7453,
       "trailer": "5DEdq57E5ls"
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
-      "vote_average": 5.803,
-      "vote_count": 1344,
+      "vote_average": 5.804,
+      "vote_count": 1345,
       "trailer": null
     },
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
@@ -121,6 +121,18 @@
       "vote_average": 6.0,
       "vote_count": 62,
       "trailer": "82OZ_JxyVhs"
+    },
+    "[K8] Ο Θάνατος σου Πάει Πολύ (Death Becomes Her)|": {
+      "id": 9374,
+      "vote_average": 6.807,
+      "vote_count": 3211,
+      "trailer": "0jPuZLUY4II"
+    },
+    "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
+      "id": 455842,
+      "vote_average": 5.736,
+      "vote_count": 87,
+      "trailer": "viUFB3Oitnk"
     }
   }
 }
