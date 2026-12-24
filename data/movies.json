@@ -1,6 +1,6 @@
 {
-  "at": 1798091929325,
-  "schedule_at": 1798091919537,
+  "at": 1798120037929,
+  "schedule_at": 1798120028895,
   "movies": {
     "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
       "id": 1386503,
@@ -17,19 +17,19 @@
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
       "vote_average": 7.256,
-      "vote_count": 7059,
+      "vote_count": 7064,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
       "vote_average": 7.304,
-      "vote_count": 20311,
+      "vote_count": 20313,
       "trailer": "Vso5o11LuGU"
     },
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
-      "vote_average": 7.4,
-      "vote_count": 14200,
+      "vote_average": 7.448,
+      "vote_count": 14201,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
@@ -41,7 +41,7 @@
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
       "id": 345,
       "vote_average": 7.48,
-      "vote_count": 7602,
+      "vote_count": 7604,
       "trailer": "qku0sbMkFZo"
     },
     "[K] Μπάτε Σκύλοι Αλέστε 2 (The Secret Life of Pets 2)|": {
@@ -59,7 +59,7 @@
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
       "vote_average": 7.265,
-      "vote_count": 16718,
+      "vote_count": 16719,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
@@ -71,7 +71,7 @@
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
       "vote_average": 6.731,
-      "vote_count": 7276,
+      "vote_count": 7279,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -95,7 +95,7 @@
     "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
       "id": 2642,
       "vote_average": 6.36,
-      "vote_count": 2334,
+      "vote_count": 2335,
       "trailer": null
     },
     "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
@@ -106,8 +106,8 @@
     },
     "[K8] Ο Θάνατος σου Πάει Πολύ (Death Becomes Her)|": {
       "id": 9374,
-      "vote_average": 6.8,
-      "vote_count": 3211,
+      "vote_average": 6.807,
+      "vote_count": 3212,
       "trailer": "0jPuZLUY4II"
     },
     "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
