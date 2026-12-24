@@ -1,13 +1,7 @@
 {
-  "at": 1798120037929,
-  "schedule_at": 1798120028895,
+  "at": 1798152609625,
+  "schedule_at": 1798152596211,
   "movies": {
-    "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
-      "id": 1386503,
-      "vote_average": 5.8,
-      "vote_count": 11,
-      "trailer": null
-    },
     "[K8] Ο Εφευρέτης των Χριστουγέννων (The Man who Invented Christmas)|": {
       "id": 450322,
       "vote_average": 6.857,
@@ -17,25 +11,25 @@
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
       "vote_average": 7.256,
-      "vote_count": 7064,
+      "vote_count": 7065,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
       "id": 259316,
       "vote_average": 7.304,
-      "vote_count": 20313,
+      "vote_count": 20314,
       "trailer": "Vso5o11LuGU"
     },
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14201,
+      "vote_count": 14205,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.862,
-      "vote_count": 974,
+      "vote_average": 5.864,
+      "vote_count": 976,
       "trailer": null
     },
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
@@ -46,9 +40,15 @@
     },
     "[K] Μπάτε Σκύλοι Αλέστε 2 (The Secret Life of Pets 2)|": {
       "id": 412117,
-      "vote_average": 6.9,
+      "vote_average": 6.938,
       "vote_count": 3503,
       "trailer": "mYocfuqu2A8"
+    },
+    "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
+      "id": 1386503,
+      "vote_average": 5.8,
+      "vote_count": 11,
+      "trailer": null
     },
     "[K] Το Μαγικό Χαλί (Up and Away)|": {
       "id": 490594,
@@ -58,7 +58,7 @@
     },
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
-      "vote_average": 7.265,
+      "vote_average": 7.3,
       "vote_count": 16719,
       "trailer": "zzCZ1W_CUoI"
     },
@@ -70,7 +70,7 @@
     },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.731,
+      "vote_average": 6.7,
       "vote_count": 7279,
       "trailer": "f0oyHtZiJJs"
     },
@@ -83,19 +83,13 @@
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
       "vote_average": 7.746,
-      "vote_count": 7455,
+      "vote_count": 7456,
       "trailer": "5DEdq57E5ls"
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
       "vote_average": 5.804,
       "vote_count": 1346,
-      "trailer": null
-    },
-    "[K12] Δύο Εβδομάδες Προθεσμία (Two Weeks Notice)|": {
-      "id": 2642,
-      "vote_average": 6.36,
-      "vote_count": 2335,
       "trailer": null
     },
     "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
@@ -133,6 +127,24 @@
       "vote_average": 6.318,
       "vote_count": 628,
       "trailer": "7sSNobjiep4"
+    },
+    "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
+      "id": 13358,
+      "vote_average": 5.518,
+      "vote_count": 114,
+      "trailer": "AQKkYL2pbHY"
+    },
+    "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
+      "id": 1794864,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "trailer": null
+    },
+    "[K] Σρεκ 2 (Shrek 2)|": {
+      "id": 809,
+      "vote_average": 7.333,
+      "vote_count": 14105,
+      "trailer": "iuNghO1XsHI"
     }
   }
 }
