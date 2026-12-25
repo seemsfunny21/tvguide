@@ -1,6 +1,6 @@
 {
-  "at": 1798178133463,
-  "schedule_at": 1798178121425,
+  "at": 1798206063883,
+  "schedule_at": 1798206049602,
   "movies": {
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
@@ -10,13 +10,13 @@
     },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.864,
-      "vote_count": 976,
+      "vote_average": 5.867,
+      "vote_count": 977,
       "trailer": null
     },
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
       "id": 345,
-      "vote_average": 7.48,
+      "vote_average": 7.5,
       "vote_count": 7606,
       "trailer": "qku0sbMkFZo"
     },
@@ -52,8 +52,8 @@
     },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.731,
-      "vote_count": 7282,
+      "vote_average": 6.73,
+      "vote_count": 7286,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -64,14 +64,14 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.746,
+      "vote_average": 7.7,
       "vote_count": 7456,
       "trailer": "5DEdq57E5ls"
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
-      "vote_average": 5.805,
-      "vote_count": 1347,
+      "vote_average": 5.808,
+      "vote_count": 1348,
       "trailer": null
     },
     "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
@@ -82,7 +82,7 @@
     },
     "[K8] Ο Θάνατος σου Πάει Πολύ (Death Becomes Her)|": {
       "id": 9374,
-      "vote_average": 6.806,
+      "vote_average": 6.8,
       "vote_count": 3214,
       "trailer": "0jPuZLUY4II"
     },
@@ -131,7 +131,7 @@
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.333,
-      "vote_count": 14107,
+      "vote_count": 14108,
       "trailer": "iuNghO1XsHI"
     }
   }
