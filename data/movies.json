@@ -1,29 +1,11 @@
 {
-  "at": 1798152609625,
-  "schedule_at": 1798152596211,
+  "at": 1798178133463,
+  "schedule_at": 1798178121425,
   "movies": {
-    "[K8] Ο Εφευρέτης των Χριστουγέννων (The Man who Invented Christmas)|": {
-      "id": 450322,
-      "vote_average": 6.857,
-      "vote_count": 917,
-      "trailer": "nx3ctBjG6yI"
-    },
-    "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
-      "id": 509,
-      "vote_average": 7.256,
-      "vote_count": 7065,
-      "trailer": "sn-m50RUf_Q"
-    },
-    "[K8] Φανταστικά Ζώα και που Βρίσκονται (Fantastic Beasts and Where to Find Them)|": {
-      "id": 259316,
-      "vote_average": 7.304,
-      "vote_count": 20314,
-      "trailer": "Vso5o11LuGU"
-    },
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
-      "vote_average": 7.448,
-      "vote_count": 14205,
+      "vote_average": 7.449,
+      "vote_count": 14206,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
@@ -35,7 +17,7 @@
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
       "id": 345,
       "vote_average": 7.48,
-      "vote_count": 7604,
+      "vote_count": 7606,
       "trailer": "qku0sbMkFZo"
     },
     "[K] Μπάτε Σκύλοι Αλέστε 2 (The Secret Life of Pets 2)|": {
@@ -58,8 +40,8 @@
     },
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
-      "vote_average": 7.3,
-      "vote_count": 16719,
+      "vote_average": 7.265,
+      "vote_count": 16720,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
@@ -70,8 +52,8 @@
     },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.7,
-      "vote_count": 7279,
+      "vote_average": 6.731,
+      "vote_count": 7282,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -88,8 +70,8 @@
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
-      "vote_average": 5.804,
-      "vote_count": 1346,
+      "vote_average": 5.805,
+      "vote_count": 1347,
       "trailer": null
     },
     "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
@@ -100,8 +82,8 @@
     },
     "[K8] Ο Θάνατος σου Πάει Πολύ (Death Becomes Her)|": {
       "id": 9374,
-      "vote_average": 6.807,
-      "vote_count": 3212,
+      "vote_average": 6.806,
+      "vote_count": 3214,
       "trailer": "0jPuZLUY4II"
     },
     "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
@@ -128,6 +110,12 @@
       "vote_count": 628,
       "trailer": "7sSNobjiep4"
     },
+    "[K8] Ο Εφευρέτης των Χριστουγέννων (The Man who Invented Christmas)|": {
+      "id": 450322,
+      "vote_average": 6.857,
+      "vote_count": 918,
+      "trailer": "nx3ctBjG6yI"
+    },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
       "id": 13358,
       "vote_average": 5.518,
@@ -143,7 +131,7 @@
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.333,
-      "vote_count": 14105,
+      "vote_count": 14107,
       "trailer": "iuNghO1XsHI"
     }
   }
