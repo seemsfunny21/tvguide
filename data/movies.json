@@ -1,29 +1,23 @@
 {
-  "at": 1798206063883,
-  "schedule_at": 1798206049602,
+  "at": 1798239003051,
+  "schedule_at": 1798238988555,
   "movies": {
-    "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
-      "id": 260513,
-      "vote_average": 7.449,
-      "vote_count": 14206,
-      "trailer": "i5qOzqD9Rms"
-    },
     "[K8] Ο Αδελφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.867,
-      "vote_count": 977,
+      "vote_average": 5.868,
+      "vote_count": 978,
       "trailer": null
     },
     "[K16] Μάτια Ερμητικά Κλειστά (Eyes Wide Shut)|": {
       "id": 345,
-      "vote_average": 7.5,
-      "vote_count": 7606,
+      "vote_average": 7.48,
+      "vote_count": 7608,
       "trailer": "qku0sbMkFZo"
     },
     "[K] Μπάτε Σκύλοι Αλέστε 2 (The Secret Life of Pets 2)|": {
       "id": 412117,
       "vote_average": 6.938,
-      "vote_count": 3503,
+      "vote_count": 3504,
       "trailer": "mYocfuqu2A8"
     },
     "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
@@ -41,7 +35,7 @@
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
       "vote_average": 7.265,
-      "vote_count": 16720,
+      "vote_count": 16721,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
@@ -52,8 +46,8 @@
     },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.73,
-      "vote_count": 7286,
+      "vote_average": 6.731,
+      "vote_count": 7289,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -64,14 +58,14 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.7,
+      "vote_average": 7.746,
       "vote_count": 7456,
       "trailer": "5DEdq57E5ls"
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
       "vote_average": 5.808,
-      "vote_count": 1348,
+      "vote_count": 1350,
       "trailer": null
     },
     "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
@@ -113,7 +107,7 @@
     "[K8] Ο Εφευρέτης των Χριστουγέννων (The Man who Invented Christmas)|": {
       "id": 450322,
       "vote_average": 6.857,
-      "vote_count": 918,
+      "vote_count": 919,
       "trailer": "nx3ctBjG6yI"
     },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
@@ -131,8 +125,32 @@
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.333,
-      "vote_count": 14108,
+      "vote_count": 14109,
       "trailer": "iuNghO1XsHI"
+    },
+    "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
+      "id": 509,
+      "vote_average": 7.256,
+      "vote_count": 7065,
+      "trailer": "sn-m50RUf_Q"
+    },
+    "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
+      "id": 2395,
+      "vote_average": 5.2,
+      "vote_count": 2175,
+      "trailer": null
+    },
+    "[K8] Χριστούγεννα στα Χάιλαντς (Christmas in Scotland)|": {
+      "id": 1152738,
+      "vote_average": 5.321,
+      "vote_count": 28,
+      "trailer": null
+    },
+    "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
+      "id": 351286,
+      "vote_average": 6.514,
+      "vote_count": 13272,
+      "trailer": "1FJD7jZqZEk"
     }
   }
 }
