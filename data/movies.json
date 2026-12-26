@@ -1,25 +1,7 @@
 {
-  "at": 1798264107835,
-  "schedule_at": 1798264094559,
+  "at": 1798289818239,
+  "schedule_at": 1798289808489,
   "movies": {
-    "[K8] Η Γιορτινή Συνταγή του Έρωτα (Christmas, Love and Fudge)|": {
-      "id": 1386503,
-      "vote_average": 5.8,
-      "vote_count": 11,
-      "trailer": null
-    },
-    "[K] Το Μαγικό Χαλί (Up and Away)|": {
-      "id": 490594,
-      "vote_average": 6.1,
-      "vote_count": 46,
-      "trailer": null
-    },
-    "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
-      "id": 20352,
-      "vote_average": 7.265,
-      "vote_count": 16723,
-      "trailer": "zzCZ1W_CUoI"
-    },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
       "id": 1786829,
       "vote_average": 5.8,
@@ -28,8 +10,8 @@
     },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.73,
-      "vote_count": 7292,
+      "vote_average": 6.731,
+      "vote_count": 7295,
       "trailer": "f0oyHtZiJJs"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -92,6 +74,12 @@
       "vote_count": 919,
       "trailer": "nx3ctBjG6yI"
     },
+    "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
+      "id": 20352,
+      "vote_average": 7.265,
+      "vote_count": 16724,
+      "trailer": "zzCZ1W_CUoI"
+    },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
       "id": 13358,
       "vote_average": 5.518,
@@ -107,13 +95,13 @@
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.333,
-      "vote_count": 14113,
+      "vote_count": 14114,
       "trailer": "iuNghO1XsHI"
     },
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
       "vote_average": 7.256,
-      "vote_count": 7066,
+      "vote_count": 7067,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
