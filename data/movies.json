@@ -1,29 +1,11 @@
 {
-  "at": 1798349975417,
-  "schedule_at": 1798349960972,
+  "at": 1798376974944,
+  "schedule_at": 1798376966612,
   "movies": {
-    "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
-      "id": 740844,
-      "vote_average": 6.0,
-      "vote_count": 62,
-      "trailer": "82OZ_JxyVhs"
-    },
-    "[K8] Ο Θάνατος σου Πάει Πολύ (Death Becomes Her)|": {
-      "id": 9374,
-      "vote_average": 6.807,
-      "vote_count": 3216,
-      "trailer": "0jPuZLUY4II"
-    },
-    "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
-      "id": 455842,
-      "vote_average": 5.736,
-      "vote_count": 87,
-      "trailer": "viUFB3Oitnk"
-    },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.7,
-      "vote_count": 7298,
+      "vote_average": 6.732,
+      "vote_count": 7303,
       "trailer": "f0oyHtZiJJs"
     },
     "[K] Μίνιονς: Η Άνοδος του Γκρου (Minions: The Rise of Gru)|": {
@@ -52,8 +34,8 @@
     },
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
-      "vote_average": 7.3,
-      "vote_count": 16727,
+      "vote_average": 7.265,
+      "vote_count": 16729,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
@@ -71,13 +53,13 @@
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.332,
-      "vote_count": 14117,
+      "vote_count": 14119,
       "trailer": "iuNghO1XsHI"
     },
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
       "vote_average": 7.254,
-      "vote_count": 7071,
+      "vote_count": 7073,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -109,6 +91,12 @@
       "vote_average": 5.892,
       "vote_count": 166,
       "trailer": "OepnD5GHZp8"
+    },
+    "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
+      "id": 455842,
+      "vote_average": 5.736,
+      "vote_count": 87,
+      "trailer": "viUFB3Oitnk"
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
