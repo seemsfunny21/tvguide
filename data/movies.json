@@ -1,19 +1,7 @@
 {
-  "at": 1798321561863,
-  "schedule_at": 1798321550668,
+  "at": 1798349975417,
+  "schedule_at": 1798349960972,
   "movies": {
-    "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
-      "id": 166428,
-      "vote_average": 7.746,
-      "vote_count": 7457,
-      "trailer": "5DEdq57E5ls"
-    },
-    "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
-      "id": 12193,
-      "vote_average": 5.808,
-      "vote_count": 1352,
-      "trailer": null
-    },
     "[K8] Ο Μικρός Νικόλας και το Κυνήγι του Κρυμμένου Θησαυρού (Little Nicholas' Treasure)|": {
       "id": 740844,
       "vote_average": 6.0,
@@ -22,8 +10,8 @@
     },
     "[K8] Ο Θάνατος σου Πάει Πολύ (Death Becomes Her)|": {
       "id": 9374,
-      "vote_average": 6.806,
-      "vote_count": 3215,
+      "vote_average": 6.807,
+      "vote_count": 3216,
       "trailer": "0jPuZLUY4II"
     },
     "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
@@ -34,14 +22,14 @@
     },
     "[K] Το Πολικό Εξπρές (The Polar Express)|": {
       "id": 5255,
-      "vote_average": 6.731,
-      "vote_count": 7297,
+      "vote_average": 6.7,
+      "vote_count": 7298,
       "trailer": "f0oyHtZiJJs"
     },
     "[K] Μίνιονς: Η Άνοδος του Γκρου (Minions: The Rise of Gru)|": {
       "id": 438148,
       "vote_average": 7.248,
-      "vote_count": 4345,
+      "vote_count": 4346,
       "trailer": "HhIl_XJ-OGA"
     },
     "[K8] Το Άρωμα των Χριστουγέννων (Christmas by Candlelight)|": {
@@ -52,7 +40,7 @@
     },
     "[K12] Τρελή από Έρωτα - Μπρίτζετ Τζόουνς: Η Επιστροφή (Bridget Jones: Mad About the Boy)|": {
       "id": 1272149,
-      "vote_average": 6.315,
+      "vote_average": 6.3,
       "vote_count": 630,
       "trailer": "7sSNobjiep4"
     },
@@ -64,14 +52,14 @@
     },
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
-      "vote_average": 7.265,
-      "vote_count": 16726,
+      "vote_average": 7.3,
+      "vote_count": 16727,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
       "id": 13358,
-      "vote_average": 5.518,
-      "vote_count": 114,
+      "vote_average": 5.557,
+      "vote_count": 115,
       "trailer": "AQKkYL2pbHY"
     },
     "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
@@ -88,8 +76,8 @@
     },
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
-      "vote_average": 7.255,
-      "vote_count": 7069,
+      "vote_average": 7.254,
+      "vote_count": 7071,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -113,7 +101,7 @@
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
       "vote_average": 6.514,
-      "vote_count": 13274,
+      "vote_count": 13275,
       "trailer": "1FJD7jZqZEk"
     },
     "[K12] Στα Ίχνη της Επιβίωσης (Walking Out)|": {
@@ -121,6 +109,24 @@
       "vote_average": 5.892,
       "vote_count": 166,
       "trailer": "OepnD5GHZp8"
+    },
+    "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
+      "id": 12193,
+      "vote_average": 5.808,
+      "vote_count": 1352,
+      "trailer": null
+    },
+    "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
+      "id": 525,
+      "vote_average": 7.715,
+      "vote_count": 4825,
+      "trailer": null
+    },
+    "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
+      "id": 11419,
+      "vote_average": 5.981,
+      "vote_count": 778,
+      "trailer": "U5jQU0gsuaE"
     }
   }
 }
