@@ -1,23 +1,11 @@
 {
-  "at": 1798409586662,
-  "schedule_at": 1798409574021,
+  "at": 1798438725351,
+  "schedule_at": 1798438716803,
   "movies": {
-    "[K12] Τρελή από Έρωτα - Μπρίτζετ Τζόουνς: Η Επιστροφή (Bridget Jones: Mad About the Boy)|": {
-      "id": 1272149,
-      "vote_average": 6.3,
-      "vote_count": 630,
-      "trailer": "7sSNobjiep4"
-    },
-    "[K8] Ο Εφευρέτης των Χριστουγέννων (The Man who Invented Christmas)|": {
-      "id": 450322,
-      "vote_average": 6.86,
-      "vote_count": 920,
-      "trailer": "nx3ctBjG6yI"
-    },
     "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
       "id": 20352,
       "vote_average": 7.265,
-      "vote_count": 16730,
+      "vote_count": 16732,
       "trailer": "zzCZ1W_CUoI"
     },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
@@ -35,7 +23,7 @@
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.332,
-      "vote_count": 14120,
+      "vote_count": 14121,
       "trailer": "iuNghO1XsHI"
     },
     "[K8] Το Άρωμα των Χριστουγέννων (Christmas by Candlelight)|": {
@@ -46,8 +34,8 @@
     },
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
-      "vote_average": 7.255,
-      "vote_count": 7074,
+      "vote_average": 7.3,
+      "vote_count": 7075,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -71,7 +59,7 @@
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
       "vote_average": 6.514,
-      "vote_count": 13275,
+      "vote_count": 13277,
       "trailer": "1FJD7jZqZEk"
     },
     "[K12] Στα Ίχνη της Επιβίωσης (Walking Out)|": {
@@ -94,8 +82,8 @@
     },
     "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
       "id": 525,
-      "vote_average": 7.7,
-      "vote_count": 4828,
+      "vote_average": 7.715,
+      "vote_count": 4829,
       "trailer": null
     },
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
@@ -106,14 +94,14 @@
     },
     "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.87,
-      "vote_count": 981,
+      "vote_average": 5.871,
+      "vote_count": 982,
       "trailer": null
     },
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
-      "vote_average": 6.5,
-      "vote_count": 4581,
+      "vote_average": 6.484,
+      "vote_count": 4583,
       "trailer": "eQfMbSe7F2g"
     },
     "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
@@ -125,7 +113,7 @@
     "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
       "id": 2698,
       "vote_average": 5.589,
-      "vote_count": 4760,
+      "vote_count": 4761,
       "trailer": "R1QArbkQsVw"
     }
   }
