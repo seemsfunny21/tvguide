@@ -1,29 +1,11 @@
 {
-  "at": 1798438725351,
-  "schedule_at": 1798438716803,
+  "at": 1798496624968,
+  "schedule_at": 1798496614348,
   "movies": {
-    "[K] Εγώ ο Απαισιότατος (Despicable me)|": {
-      "id": 20352,
-      "vote_average": 7.265,
-      "vote_count": 16732,
-      "trailer": "zzCZ1W_CUoI"
-    },
-    "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
-      "id": 13358,
-      "vote_average": 5.557,
-      "vote_count": 115,
-      "trailer": "AQKkYL2pbHY"
-    },
-    "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
-      "id": 1794864,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "trailer": null
-    },
     "[K] Σρεκ 2 (Shrek 2)|": {
       "id": 809,
       "vote_average": 7.332,
-      "vote_count": 14121,
+      "vote_count": 14124,
       "trailer": "iuNghO1XsHI"
     },
     "[K8] Το Άρωμα των Χριστουγέννων (Christmas by Candlelight)|": {
@@ -34,8 +16,8 @@
     },
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
-      "vote_average": 7.3,
-      "vote_count": 7075,
+      "vote_average": 7.254,
+      "vote_count": 7076,
       "trailer": "sn-m50RUf_Q"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -59,7 +41,7 @@
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
       "vote_average": 6.514,
-      "vote_count": 13277,
+      "vote_count": 13278,
       "trailer": "1FJD7jZqZEk"
     },
     "[K12] Στα Ίχνη της Επιβίωσης (Walking Out)|": {
@@ -74,6 +56,12 @@
       "vote_count": 88,
       "trailer": "viUFB3Oitnk"
     },
+    "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
+      "id": 13358,
+      "vote_average": 5.6,
+      "vote_count": 115,
+      "trailer": "AQKkYL2pbHY"
+    },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
       "vote_average": 5.808,
@@ -83,25 +71,25 @@
     "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
       "id": 525,
       "vote_average": 7.715,
-      "vote_count": 4829,
+      "vote_count": 4830,
       "trailer": null
     },
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
       "id": 11419,
-      "vote_average": 5.976,
-      "vote_count": 778,
+      "vote_average": 5.977,
+      "vote_count": 779,
       "trailer": "U5jQU0gsuaE"
     },
     "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.871,
+      "vote_average": 5.9,
       "vote_count": 982,
       "trailer": null
     },
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
-      "vote_average": 6.484,
-      "vote_count": 4583,
+      "vote_average": 6.5,
+      "vote_count": 4584,
       "trailer": "eQfMbSe7F2g"
     },
     "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
@@ -113,8 +101,44 @@
     "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
       "id": 2698,
       "vote_average": 5.589,
-      "vote_count": 4761,
+      "vote_count": 4762,
       "trailer": "R1QArbkQsVw"
+    },
+    "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
+      "id": 1794864,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "trailer": null
+    },
+    "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
+      "id": 637693,
+      "vote_average": 7.214,
+      "vote_count": 599,
+      "trailer": null
+    },
+    "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
+      "id": 260513,
+      "vote_average": 7.448,
+      "vote_count": 14217,
+      "trailer": "i5qOzqD9Rms"
+    },
+    "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
+      "id": 2899,
+      "vote_average": 7.364,
+      "vote_count": 3923,
+      "trailer": "_MPJs0vD_oQ"
+    },
+    "[K8] Χριστούγεννα, Ναι! (Yes, Christmas)|": {
+      "id": 1771940,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "trailer": null
+    },
+    "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
+      "id": 57800,
+      "vote_average": 6.398,
+      "vote_count": 8459,
+      "trailer": "uDvtgm2REGI"
     }
   }
 }
