@@ -1,25 +1,7 @@
 {
-  "at": 1798527619764,
-  "schedule_at": 1798527605539,
+  "at": 1798574112292,
+  "schedule_at": 1798574097950,
   "movies": {
-    "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
-      "id": 509,
-      "vote_average": 7.254,
-      "vote_count": 7076,
-      "trailer": "sn-m50RUf_Q"
-    },
-    "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
-      "id": 2395,
-      "vote_average": 5.236,
-      "vote_count": 2176,
-      "trailer": null
-    },
-    "[K8] Χριστούγεννα στα Χάιλαντς (Christmas in Scotland)|": {
-      "id": 1152738,
-      "vote_average": 5.321,
-      "vote_count": 28,
-      "trailer": null
-    },
     "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
       "id": 1786829,
       "vote_average": 5.8,
@@ -29,7 +11,7 @@
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
       "vote_average": 6.514,
-      "vote_count": 13278,
+      "vote_count": 13279,
       "trailer": "1FJD7jZqZEk"
     },
     "[K12] Στα Ίχνη της Επιβίωσης (Walking Out)|": {
@@ -52,14 +34,14 @@
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
-      "vote_average": 5.807,
-      "vote_count": 1353,
+      "vote_average": 5.812,
+      "vote_count": 1357,
       "trailer": null
     },
     "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
       "id": 525,
       "vote_average": 7.715,
-      "vote_count": 4831,
+      "vote_count": 4834,
       "trailer": null
     },
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
@@ -70,14 +52,14 @@
     },
     "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.871,
-      "vote_count": 983,
+      "vote_average": 5.87,
+      "vote_count": 984,
       "trailer": null
     },
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
-      "vote_average": 6.483,
-      "vote_count": 4584,
+      "vote_average": 6.5,
+      "vote_count": 4587,
       "trailer": "eQfMbSe7F2g"
     },
     "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
@@ -89,7 +71,7 @@
     "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
       "id": 2698,
       "vote_average": 5.589,
-      "vote_count": 4762,
+      "vote_count": 4763,
       "trailer": "R1QArbkQsVw"
     },
     "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
@@ -107,13 +89,13 @@
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14220,
+      "vote_count": 14223,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
       "id": 2899,
       "vote_average": 7.364,
-      "vote_count": 3923,
+      "vote_count": 3925,
       "trailer": "_MPJs0vD_oQ"
     },
     "[K8] Χριστούγεννα, Ναι! (Yes, Christmas)|": {
@@ -125,7 +107,7 @@
     "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
       "id": 57800,
       "vote_average": 6.398,
-      "vote_count": 8460,
+      "vote_count": 8461,
       "trailer": "uDvtgm2REGI"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -134,17 +116,35 @@
       "vote_count": 1,
       "trailer": null
     },
-    "[K8] Κάτι πιο Ποπ 3 (Pitch Perfect 3)|": {
-      "id": 353616,
-      "vote_average": 6.507,
-      "vote_count": 3554,
-      "trailer": "aVsOXRgjeeU"
-    },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
       "vote_average": 7.746,
       "vote_count": 7462,
       "trailer": "5DEdq57E5ls"
+    },
+    "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
+      "id": 60293,
+      "vote_average": 6.87,
+      "vote_count": 181,
+      "trailer": null
+    },
+    "[K] Garfield 2 (Garfield: A Tail of Two Kitties)|": {
+      "id": 9513,
+      "vote_average": 5.608,
+      "vote_count": 2424,
+      "trailer": null
+    },
+    "[K] Η Οικογένεια Άνταμς 2 (The Addams Family 2)|": {
+      "id": 639721,
+      "vote_average": 6.918,
+      "vote_count": 1479,
+      "trailer": "946LiJiMQrQ"
+    },
+    "[K8] Τα Δαχτυλίδια των Χριστουγέννων (Five Gold Rings)|": {
+      "id": 1360784,
+      "vote_average": 6.2,
+      "vote_count": 22,
+      "trailer": "NmW2DA2V570"
     }
   }
 }
