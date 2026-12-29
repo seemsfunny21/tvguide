@@ -1,19 +1,7 @@
 {
-  "at": 1798496624968,
-  "schedule_at": 1798496614348,
+  "at": 1798527619764,
+  "schedule_at": 1798527605539,
   "movies": {
-    "[K] Σρεκ 2 (Shrek 2)|": {
-      "id": 809,
-      "vote_average": 7.332,
-      "vote_count": 14124,
-      "trailer": "iuNghO1XsHI"
-    },
-    "[K8] Το Άρωμα των Χριστουγέννων (Christmas by Candlelight)|": {
-      "id": 1142366,
-      "vote_average": 6.34,
-      "vote_count": 25,
-      "trailer": "eq18veSFGWo"
-    },
     "[K8] Μια Βραδιά στο Νότινγκ Χιλ (Notting Hill)|": {
       "id": 509,
       "vote_average": 7.254,
@@ -64,14 +52,14 @@
     },
     "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
       "id": 12193,
-      "vote_average": 5.808,
-      "vote_count": 1352,
+      "vote_average": 5.807,
+      "vote_count": 1353,
       "trailer": null
     },
     "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
       "id": 525,
       "vote_average": 7.715,
-      "vote_count": 4830,
+      "vote_count": 4831,
       "trailer": null
     },
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
@@ -82,13 +70,13 @@
     },
     "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
-      "vote_average": 5.9,
-      "vote_count": 982,
+      "vote_average": 5.871,
+      "vote_count": 983,
       "trailer": null
     },
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
-      "vote_average": 6.5,
+      "vote_average": 6.483,
       "vote_count": 4584,
       "trailer": "eQfMbSe7F2g"
     },
@@ -112,14 +100,14 @@
     },
     "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
       "id": 637693,
-      "vote_average": 7.214,
+      "vote_average": 7.2,
       "vote_count": 599,
       "trailer": null
     },
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14217,
+      "vote_count": 14220,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
@@ -137,8 +125,26 @@
     "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
       "id": 57800,
       "vote_average": 6.398,
-      "vote_count": 8459,
+      "vote_count": 8460,
       "trailer": "uDvtgm2REGI"
+    },
+    "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
+      "id": 1771047,
+      "vote_average": 5.0,
+      "vote_count": 1,
+      "trailer": null
+    },
+    "[K8] Κάτι πιο Ποπ 3 (Pitch Perfect 3)|": {
+      "id": 353616,
+      "vote_average": 6.507,
+      "vote_count": 3554,
+      "trailer": "aVsOXRgjeeU"
+    },
+    "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
+      "id": 166428,
+      "vote_average": 7.746,
+      "vote_count": 7462,
+      "trailer": "5DEdq57E5ls"
     }
   }
 }
