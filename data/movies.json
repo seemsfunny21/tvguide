@@ -1,16 +1,16 @@
 {
-  "at": 1798640444077,
-  "schedule_at": 1798640433914,
+  "at": 1798675007369,
+  "schedule_at": 1798674990616,
   "movies": {
     "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
       "id": 525,
-      "vote_average": 7.715,
-      "vote_count": 4835,
+      "vote_average": 7.714,
+      "vote_count": 4836,
       "trailer": null
     },
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
       "id": 11419,
-      "vote_average": 5.977,
+      "vote_average": 6.0,
       "vote_count": 780,
       "trailer": "U5jQU0gsuaE"
     },
@@ -23,7 +23,7 @@
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
       "vote_average": 6.483,
-      "vote_count": 4590,
+      "vote_count": 4592,
       "trailer": "eQfMbSe7F2g"
     },
     "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
@@ -46,8 +46,8 @@
     },
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
-      "vote_average": 6.5,
-      "vote_count": 13281,
+      "vote_average": 6.513,
+      "vote_count": 13285,
       "trailer": "1FJD7jZqZEk"
     },
     "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
@@ -59,7 +59,7 @@
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14225,
+      "vote_count": 14228,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
@@ -88,8 +88,8 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.7,
-      "vote_count": 7464,
+      "vote_average": 7.746,
+      "vote_count": 7465,
       "trailer": "5DEdq57E5ls"
     },
     "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
@@ -130,8 +130,8 @@
     },
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
-      "vote_average": 6.7,
-      "vote_count": 11460,
+      "vote_average": 6.724,
+      "vote_count": 11461,
       "trailer": "SDofO3P2HpE"
     },
     "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
@@ -151,6 +151,36 @@
       "vote_average": 6.033,
       "vote_count": 3164,
       "trailer": null
+    },
+    "[K8] Ο Μπόμπιρας Ξεπόρτισε (Baby's Day Out)|": {
+      "id": 11212,
+      "vote_average": 6.438,
+      "vote_count": 1567,
+      "trailer": null
+    },
+    "[K8] Μις... Με το Ζόρι (Miss Congeniality)|": {
+      "id": 1493,
+      "vote_average": 6.531,
+      "vote_count": 4456,
+      "trailer": "MSXZJDuNwJE"
+    },
+    "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
+      "id": 2395,
+      "vote_average": 5.236,
+      "vote_count": 2176,
+      "trailer": null
+    },
+    "[K12] Η Χιονάτη και ο Κυνηγός (Snow White and the Huntsman)|": {
+      "id": 58595,
+      "vote_average": 5.981,
+      "vote_count": 8493,
+      "trailer": "hDzRFcxlkMw"
+    },
+    "[K16] Παιχνίδια Διαφθοράς (The Corruptor)|": {
+      "id": 9455,
+      "vote_average": 6.114,
+      "vote_count": 341,
+      "trailer": "kPaU8mN1Ib4"
     }
   }
 }
