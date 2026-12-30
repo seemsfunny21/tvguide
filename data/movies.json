@@ -1,23 +1,11 @@
 {
-  "at": 1798611290521,
-  "schedule_at": 1798611276287,
+  "at": 1798640444077,
+  "schedule_at": 1798640433914,
   "movies": {
-    "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
-      "id": 13358,
-      "vote_average": 5.6,
-      "vote_count": 115,
-      "trailer": "AQKkYL2pbHY"
-    },
-    "[K8] Χριστούγεννα στα Τέσσερα (Four Christmases)|": {
-      "id": 12193,
-      "vote_average": 5.812,
-      "vote_count": 1357,
-      "trailer": null
-    },
     "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
       "id": 525,
       "vote_average": 7.715,
-      "vote_count": 4834,
+      "vote_count": 4835,
       "trailer": null
     },
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
@@ -34,8 +22,8 @@
     },
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
-      "vote_average": 6.482,
-      "vote_count": 4588,
+      "vote_average": 6.483,
+      "vote_count": 4590,
       "trailer": "eQfMbSe7F2g"
     },
     "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
@@ -58,8 +46,8 @@
     },
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
-      "vote_average": 6.513,
-      "vote_count": 13280,
+      "vote_average": 6.5,
+      "vote_count": 13281,
       "trailer": "1FJD7jZqZEk"
     },
     "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
@@ -71,7 +59,7 @@
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14224,
+      "vote_count": 14225,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
@@ -100,8 +88,8 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.746,
-      "vote_count": 7463,
+      "vote_average": 7.7,
+      "vote_count": 7464,
       "trailer": "5DEdq57E5ls"
     },
     "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
@@ -142,9 +130,27 @@
     },
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
-      "vote_average": 6.724,
+      "vote_average": 6.7,
       "vote_count": 11460,
       "trailer": "SDofO3P2HpE"
+    },
+    "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
+      "id": 913740,
+      "vote_average": 5.7,
+      "vote_count": 20,
+      "trailer": "ImYCDP06a3w"
+    },
+    "[K] Σρεκ ο Τρίτος (Shrek the Third)|": {
+      "id": 810,
+      "vote_average": 6.311,
+      "vote_count": 10247,
+      "trailer": "InR865IDDjU"
+    },
+    "[K8] Όταν Γνώρισα την Πόλυ (Along Came Polly)|": {
+      "id": 5966,
+      "vote_average": 6.033,
+      "vote_count": 3164,
+      "trailer": null
     }
   }
 }
