@@ -1,31 +1,7 @@
 {
-  "at": 1798574112292,
-  "schedule_at": 1798574097950,
+  "at": 1798611290521,
+  "schedule_at": 1798611276287,
   "movies": {
-    "[K8] Γιορτινά Μπερδέματα (An Unexpected Christmas Plan)|": {
-      "id": 1786829,
-      "vote_average": 5.8,
-      "vote_count": 5,
-      "trailer": null
-    },
-    "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
-      "id": 351286,
-      "vote_average": 6.514,
-      "vote_count": 13279,
-      "trailer": "1FJD7jZqZEk"
-    },
-    "[K12] Στα Ίχνη της Επιβίωσης (Walking Out)|": {
-      "id": 428446,
-      "vote_average": 5.892,
-      "vote_count": 166,
-      "trailer": "OepnD5GHZp8"
-    },
-    "[K] Έλλιοτ, ο πιο Μικρός Τάρανδος (Elliot, the Littlest Reindeer)|": {
-      "id": 455842,
-      "vote_average": 5.727,
-      "vote_count": 88,
-      "trailer": "viUFB3Oitnk"
-    },
     "[K8] Τα Χριστούγεννα του Ντένις του Τρομερού (A Dennis the Menace Christmas)|": {
       "id": 13358,
       "vote_average": 5.6,
@@ -47,7 +23,7 @@
     "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
       "id": 11419,
       "vote_average": 5.977,
-      "vote_count": 779,
+      "vote_count": 780,
       "trailer": "U5jQU0gsuaE"
     },
     "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
@@ -58,8 +34,8 @@
     },
     "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
       "id": 335977,
-      "vote_average": 6.5,
-      "vote_count": 4587,
+      "vote_average": 6.482,
+      "vote_count": 4588,
       "trailer": "eQfMbSe7F2g"
     },
     "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
@@ -80,6 +56,12 @@
       "vote_count": 0,
       "trailer": null
     },
+    "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
+      "id": 351286,
+      "vote_average": 6.513,
+      "vote_count": 13280,
+      "trailer": "1FJD7jZqZEk"
+    },
     "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
       "id": 637693,
       "vote_average": 7.2,
@@ -89,7 +71,7 @@
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14223,
+      "vote_count": 14224,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
@@ -107,7 +89,7 @@
     "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
       "id": 57800,
       "vote_average": 6.398,
-      "vote_count": 8461,
+      "vote_count": 8462,
       "trailer": "uDvtgm2REGI"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -119,7 +101,7 @@
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
       "vote_average": 7.746,
-      "vote_count": 7462,
+      "vote_count": 7463,
       "trailer": "5DEdq57E5ls"
     },
     "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
@@ -145,6 +127,24 @@
       "vote_average": 6.2,
       "vote_count": 22,
       "trailer": "NmW2DA2V570"
+    },
+    "[K8] Ήρθε ο Έρωτας στην Πόλη (New in Town)|": {
+      "id": 14536,
+      "vote_average": 5.838,
+      "vote_count": 545,
+      "trailer": "_K_JXt8qJqU"
+    },
+    "[K8] Χριστούγεννα στα Χάιλαντς (Christmas in Scotland)|": {
+      "id": 1152738,
+      "vote_average": 5.321,
+      "vote_count": 28,
+      "trailer": null
+    },
+    "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
+      "id": 294254,
+      "vote_average": 6.724,
+      "vote_count": 11460,
+      "trailer": "SDofO3P2HpE"
     }
   }
 }
