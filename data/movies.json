@@ -1,29 +1,11 @@
 {
-  "at": 1798727375692,
-  "schedule_at": 1798727357833,
+  "at": 1798759956197,
+  "schedule_at": 1798759941025,
   "movies": {
-    "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
-      "id": 5375,
-      "vote_average": 5.868,
-      "vote_count": 985,
-      "trailer": null
-    },
-    "[K12] Ο Ιντιάνα Τζόουνς και ο Δίσκος του Πεπρωμένου (Indiana Jones and the Dial of Destiny)|": {
-      "id": 335977,
-      "vote_average": 6.482,
-      "vote_count": 4594,
-      "trailer": "eQfMbSe7F2g"
-    },
-    "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
-      "id": 1053725,
-      "vote_average": 5.8,
-      "vote_count": 20,
-      "trailer": "-L110ARj3Ug"
-    },
     "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
       "id": 2698,
       "vote_average": 5.589,
-      "vote_count": 4765,
+      "vote_count": 4767,
       "trailer": "R1QArbkQsVw"
     },
     "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
@@ -34,8 +16,8 @@
     },
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
-      "vote_average": 6.5,
-      "vote_count": 13287,
+      "vote_average": 6.514,
+      "vote_count": 13288,
       "trailer": "1FJD7jZqZEk"
     },
     "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
@@ -47,7 +29,7 @@
     "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
       "id": 260513,
       "vote_average": 7.448,
-      "vote_count": 14229,
+      "vote_count": 14231,
       "trailer": "i5qOzqD9Rms"
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
@@ -65,7 +47,7 @@
     "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
       "id": 57800,
       "vote_average": 6.397,
-      "vote_count": 8465,
+      "vote_count": 8467,
       "trailer": "uDvtgm2REGI"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -76,8 +58,8 @@
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.746,
-      "vote_count": 7467,
+      "vote_average": 7.7,
+      "vote_count": 7468,
       "trailer": "5DEdq57E5ls"
     },
     "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
@@ -106,9 +88,15 @@
     },
     "[K8] Ήρθε ο Έρωτας στην Πόλη (New in Town)|": {
       "id": 14536,
-      "vote_average": 5.838,
-      "vote_count": 545,
+      "vote_average": 5.834,
+      "vote_count": 546,
       "trailer": "_K_JXt8qJqU"
+    },
+    "[K8] Βασιλικά Χριστούγεννα Μαζί σου! (Royally Yours, This Christmas)|": {
+      "id": 1053725,
+      "vote_average": 5.8,
+      "vote_count": 20,
+      "trailer": "-L110ARj3Ug"
     },
     "[K8] Χριστούγεννα στα Χάιλαντς (Christmas in Scotland)|": {
       "id": 1152738,
@@ -119,7 +107,7 @@
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
       "vote_average": 6.724,
-      "vote_count": 11465,
+      "vote_count": 11466,
       "trailer": "SDofO3P2HpE"
     },
     "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
@@ -131,7 +119,7 @@
     "[K] Σρεκ ο Τρίτος (Shrek the Third)|": {
       "id": 810,
       "vote_average": 6.31,
-      "vote_count": 10250,
+      "vote_count": 10251,
       "trailer": "InR865IDDjU"
     },
     "[K8] Όταν Γνώρισα την Πόλυ (Along Came Polly)|": {
@@ -148,8 +136,8 @@
     },
     "[K8] Μις... Με το Ζόρι (Miss Congeniality)|": {
       "id": 1493,
-      "vote_average": 6.532,
-      "vote_count": 4459,
+      "vote_average": 6.531,
+      "vote_count": 4460,
       "trailer": "MSXZJDuNwJE"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -160,8 +148,8 @@
     },
     "[K12] Η Χιονάτη και ο Κυνηγός (Snow White and the Huntsman)|": {
       "id": 58595,
-      "vote_average": 5.981,
-      "vote_count": 8493,
+      "vote_average": 5.98,
+      "vote_count": 8495,
       "trailer": "hDzRFcxlkMw"
     },
     "[K16] Παιχνίδια Διαφθοράς (The Corruptor)|": {
@@ -173,7 +161,7 @@
     "[K12] Ο Λαβύρινθος: Η Τελική Δοκιμασία (Maze Runner: The Death Cure)|": {
       "id": 336843,
       "vote_average": 7.061,
-      "vote_count": 8751,
+      "vote_count": 8752,
       "trailer": "Ww1GiTIJF_Y"
     },
     "[K8] Ο Φίλος μου ο Πιγκουίνος (My Penguin Friend)|": {
@@ -187,6 +175,24 @@
       "vote_average": 6.1,
       "vote_count": 70,
       "trailer": "iu1jG_uiRdM"
+    },
+    "[K12] Jurassic World: Κυριαρχία (Jurassic World: Dominion)|": {
+      "id": 507086,
+      "vote_average": 6.561,
+      "vote_count": 7517,
+      "trailer": "DtQycgMD4HQ"
+    },
+    "[K12] Ο Άρχοντας των Δαχτυλιδιών: Οι Δύο Πύργοι (The Lord of the Rings: The Two Towers)|": {
+      "id": 121,
+      "vote_average": 8.435,
+      "vote_count": 25352,
+      "trailer": "nuTU5XcZTLA"
+    },
+    "[K12] Ο Οίκος Gucci (House of Gucci)|": {
+      "id": 644495,
+      "vote_average": 6.558,
+      "vote_count": 3635,
+      "trailer": "eGNnpVKxV6s"
     }
   }
 }
