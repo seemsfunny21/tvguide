@@ -1,19 +1,7 @@
 {
-  "at": 1798675007369,
-  "schedule_at": 1798674990616,
+  "at": 1798697596509,
+  "schedule_at": 1798697579675,
   "movies": {
-    "[K12] Οι Ατσίδες με τα Μπλε (The Blues Brothers)|": {
-      "id": 525,
-      "vote_average": 7.714,
-      "vote_count": 4836,
-      "trailer": null
-    },
-    "[K12] Διακοπές στο Λας Βέγκας (Vegas Vacation)|": {
-      "id": 11419,
-      "vote_average": 6.0,
-      "vote_count": 780,
-      "trailer": "U5jQU0gsuaE"
-    },
     "[K8] Ο Αδερφός του Αϊ Βασίλη (Fred Claus)|": {
       "id": 5375,
       "vote_average": 5.87,
@@ -35,7 +23,7 @@
     "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
       "id": 2698,
       "vote_average": 5.589,
-      "vote_count": 4763,
+      "vote_count": 4765,
       "trailer": "R1QArbkQsVw"
     },
     "[K8] Το Αμπαλάζ των Γιορτινών Αναμνήσεων (Wrapped in Christmas Memories)|": {
@@ -46,8 +34,8 @@
     },
     "[K12] Jurassic World: Το Βασίλειο Έπεσε (Jurassic World: Fallen Kingdom)|": {
       "id": 351286,
-      "vote_average": 6.513,
-      "vote_count": 13285,
+      "vote_average": 6.5,
+      "vote_count": 13286,
       "trailer": "1FJD7jZqZEk"
     },
     "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
@@ -64,8 +52,8 @@
     },
     "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
       "id": 2899,
-      "vote_average": 7.364,
-      "vote_count": 3925,
+      "vote_average": 7.365,
+      "vote_count": 3927,
       "trailer": "_MPJs0vD_oQ"
     },
     "[K8] Χριστούγεννα, Ναι! (Yes, Christmas)|": {
@@ -76,8 +64,8 @@
     },
     "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
       "id": 57800,
-      "vote_average": 6.398,
-      "vote_count": 8462,
+      "vote_average": 6.397,
+      "vote_count": 8465,
       "trailer": "uDvtgm2REGI"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -131,7 +119,7 @@
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
       "vote_average": 6.724,
-      "vote_count": 11461,
+      "vote_count": 11463,
       "trailer": "SDofO3P2HpE"
     },
     "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
@@ -148,20 +136,20 @@
     },
     "[K8] Όταν Γνώρισα την Πόλυ (Along Came Polly)|": {
       "id": 5966,
-      "vote_average": 6.033,
-      "vote_count": 3164,
+      "vote_average": 6.031,
+      "vote_count": 3166,
       "trailer": null
     },
     "[K8] Ο Μπόμπιρας Ξεπόρτισε (Baby's Day Out)|": {
       "id": 11212,
-      "vote_average": 6.438,
-      "vote_count": 1567,
+      "vote_average": 6.4,
+      "vote_count": 1568,
       "trailer": null
     },
     "[K8] Μις... Με το Ζόρι (Miss Congeniality)|": {
       "id": 1493,
-      "vote_average": 6.531,
-      "vote_count": 4456,
+      "vote_average": 6.532,
+      "vote_count": 4458,
       "trailer": "MSXZJDuNwJE"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -181,6 +169,12 @@
       "vote_average": 6.114,
       "vote_count": 341,
       "trailer": "kPaU8mN1Ib4"
+    },
+    "[K12] Ο Λαβύρινθος: Η Τελική Δοκιμασία (Maze Runner: The Death Cure)|": {
+      "id": 336843,
+      "vote_average": 7.061,
+      "vote_count": 8751,
+      "trailer": "Ww1GiTIJF_Y"
     }
   }
 }
