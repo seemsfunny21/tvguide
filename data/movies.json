@@ -1,25 +1,7 @@
 {
-  "at": 1798786055398,
-  "schedule_at": 1798786039433,
+  "at": 1798832909353,
+  "schedule_at": 1798832892077,
   "movies": {
-    "[K8] Σπίριτ ο Ατίθασος (Spirit Untamed)|": {
-      "id": 637693,
-      "vote_average": 7.2,
-      "vote_count": 599,
-      "trailer": null
-    },
-    "[K] Οι Απίθανοι 2 (Incredibles 2)|": {
-      "id": 260513,
-      "vote_average": 7.448,
-      "vote_count": 14231,
-      "trailer": "i5qOzqD9Rms"
-    },
-    "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
-      "id": 2899,
-      "vote_average": 7.365,
-      "vote_count": 3927,
-      "trailer": "_MPJs0vD_oQ"
-    },
     "[K8] Χριστούγεννα, Ναι! (Yes, Christmas)|": {
       "id": 1771940,
       "vote_average": 0.0,
@@ -29,7 +11,7 @@
     "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
       "id": 57800,
       "vote_average": 6.397,
-      "vote_count": 8469,
+      "vote_count": 8470,
       "trailer": "uDvtgm2REGI"
     },
     "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
@@ -40,26 +22,32 @@
     },
     "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
       "id": 2698,
-      "vote_average": 5.59,
-      "vote_count": 4768,
+      "vote_average": 5.589,
+      "vote_count": 4769,
       "trailer": "R1QArbkQsVw"
     },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.7,
-      "vote_count": 7468,
+      "vote_average": 7.746,
+      "vote_count": 7470,
       "trailer": "5DEdq57E5ls"
     },
     "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
       "id": 60293,
-      "vote_average": 6.86,
-      "vote_count": 182,
+      "vote_average": 6.85,
+      "vote_count": 183,
       "trailer": null
+    },
+    "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
+      "id": 2899,
+      "vote_average": 7.365,
+      "vote_count": 3927,
+      "trailer": "_MPJs0vD_oQ"
     },
     "[K] Garfield 2 (Garfield: A Tail of Two Kitties)|": {
       "id": 9513,
       "vote_average": 5.607,
-      "vote_count": 2426,
+      "vote_count": 2427,
       "trailer": null
     },
     "[K] Η Οικογένεια Άνταμς 2 (The Addams Family 2)|": {
@@ -95,7 +83,7 @@
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
       "vote_average": 6.724,
-      "vote_count": 11467,
+      "vote_count": 11469,
       "trailer": "SDofO3P2HpE"
     },
     "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
@@ -107,7 +95,7 @@
     "[K] Σρεκ ο Τρίτος (Shrek the Third)|": {
       "id": 810,
       "vote_average": 6.31,
-      "vote_count": 10252,
+      "vote_count": 10254,
       "trailer": "InR865IDDjU"
     },
     "[K8] Όταν Γνώρισα την Πόλυ (Along Came Polly)|": {
@@ -118,14 +106,14 @@
     },
     "[K8] Ο Μπόμπιρας Ξεπόρτισε (Baby's Day Out)|": {
       "id": 11212,
-      "vote_average": 6.437,
-      "vote_count": 1570,
+      "vote_average": 6.438,
+      "vote_count": 1571,
       "trailer": null
     },
     "[K8] Μις... Με το Ζόρι (Miss Congeniality)|": {
       "id": 1493,
-      "vote_average": 6.531,
-      "vote_count": 4461,
+      "vote_average": 6.532,
+      "vote_count": 4462,
       "trailer": "MSXZJDuNwJE"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -137,7 +125,7 @@
     "[K12] Η Χιονάτη και ο Κυνηγός (Snow White and the Huntsman)|": {
       "id": 58595,
       "vote_average": 5.98,
-      "vote_count": 8496,
+      "vote_count": 8497,
       "trailer": "hDzRFcxlkMw"
     },
     "[K16] Παιχνίδια Διαφθοράς (The Corruptor)|": {
@@ -149,7 +137,7 @@
     "[K12] Ο Λαβύρινθος: Η Τελική Δοκιμασία (Maze Runner: The Death Cure)|": {
       "id": 336843,
       "vote_average": 7.061,
-      "vote_count": 8753,
+      "vote_count": 8754,
       "trailer": "Ww1GiTIJF_Y"
     },
     "[K8] Ο Φίλος μου ο Πιγκουίνος (My Penguin Friend)|": {
@@ -173,13 +161,13 @@
     "[K12] Ο Άρχοντας των Δαχτυλιδιών: Οι Δύο Πύργοι (The Lord of the Rings: The Two Towers)|": {
       "id": 121,
       "vote_average": 8.435,
-      "vote_count": 25356,
+      "vote_count": 25360,
       "trailer": "nuTU5XcZTLA"
     },
     "[K12] Ο Οίκος Gucci (House of Gucci)|": {
       "id": 644495,
       "vote_average": 6.558,
-      "vote_count": 3635,
+      "vote_count": 3636,
       "trailer": "eGNnpVKxV6s"
     },
     "[K12] Ο Δρόμος της Εξιλέωσης (Desperation Road)|": {
@@ -190,8 +178,8 @@
     },
     "[K12] Όταν Συνάντησε τον Μπιλ (Meet Bill)|": {
       "id": 13243,
-      "vote_average": 6.0,
-      "vote_count": 374,
+      "vote_average": 6.019,
+      "vote_count": 375,
       "trailer": null
     }
   }
