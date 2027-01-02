@@ -1,35 +1,11 @@
 {
-  "at": 1798832909353,
-  "schedule_at": 1798832892077,
+  "at": 1798869787070,
+  "schedule_at": 1798869775411,
   "movies": {
-    "[K8] Χριστούγεννα, Ναι! (Yes, Christmas)|": {
-      "id": 1771940,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "trailer": null
-    },
-    "[K] Η Εποχή των Παγετώνων 4: Ο Χορός των Ηπείρων (Ice Age: Continental Drift)|": {
-      "id": 57800,
-      "vote_average": 6.397,
-      "vote_count": 8470,
-      "trailer": "uDvtgm2REGI"
-    },
-    "[K8] Ένα Ταίρι για τον Mr. Christmas (A Match for Mr. Christmas)|": {
-      "id": 1771047,
-      "vote_average": 5.0,
-      "vote_count": 1,
-      "trailer": null
-    },
-    "[K8] Νώε για μια Εβδομάδα (Evan Almighty)|": {
-      "id": 2698,
-      "vote_average": 5.589,
-      "vote_count": 4769,
-      "trailer": "R1QArbkQsVw"
-    },
     "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
       "id": 166428,
-      "vote_average": 7.746,
-      "vote_count": 7470,
+      "vote_average": 7.745,
+      "vote_count": 7472,
       "trailer": "5DEdq57E5ls"
     },
     "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
@@ -83,7 +59,7 @@
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
       "vote_average": 6.724,
-      "vote_count": 11469,
+      "vote_count": 11472,
       "trailer": "SDofO3P2HpE"
     },
     "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
@@ -95,13 +71,13 @@
     "[K] Σρεκ ο Τρίτος (Shrek the Third)|": {
       "id": 810,
       "vote_average": 6.31,
-      "vote_count": 10254,
+      "vote_count": 10256,
       "trailer": "InR865IDDjU"
     },
     "[K8] Όταν Γνώρισα την Πόλυ (Along Came Polly)|": {
       "id": 5966,
       "vote_average": 6.031,
-      "vote_count": 3167,
+      "vote_count": 3168,
       "trailer": null
     },
     "[K8] Ο Μπόμπιρας Ξεπόρτισε (Baby's Day Out)|": {
@@ -112,8 +88,8 @@
     },
     "[K8] Μις... Με το Ζόρι (Miss Congeniality)|": {
       "id": 1493,
-      "vote_average": 6.532,
-      "vote_count": 4462,
+      "vote_average": 6.531,
+      "vote_count": 4464,
       "trailer": "MSXZJDuNwJE"
     },
     "[K8] Ο Αστερίξ στους Ολυμπιακούς Αγώνες (Asterix at the Olympic Games)|": {
@@ -125,24 +101,30 @@
     "[K12] Η Χιονάτη και ο Κυνηγός (Snow White and the Huntsman)|": {
       "id": 58595,
       "vote_average": 5.98,
-      "vote_count": 8497,
+      "vote_count": 8499,
       "trailer": "hDzRFcxlkMw"
+    },
+    "[K8] Χριστούγεννα, Ναι! (Yes, Christmas)|": {
+      "id": 1771940,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "trailer": null
     },
     "[K16] Παιχνίδια Διαφθοράς (The Corruptor)|": {
       "id": 9455,
-      "vote_average": 6.114,
+      "vote_average": 6.1,
       "vote_count": 342,
       "trailer": "kPaU8mN1Ib4"
     },
     "[K12] Ο Λαβύρινθος: Η Τελική Δοκιμασία (Maze Runner: The Death Cure)|": {
       "id": 336843,
-      "vote_average": 7.061,
-      "vote_count": 8754,
+      "vote_average": 7.06,
+      "vote_count": 8758,
       "trailer": "Ww1GiTIJF_Y"
     },
     "[K8] Ο Φίλος μου ο Πιγκουίνος (My Penguin Friend)|": {
       "id": 1159799,
-      "vote_average": 7.4,
+      "vote_average": 7.363,
       "vote_count": 212,
       "trailer": "mMtcsYrj9e4"
     },
@@ -155,19 +137,19 @@
     "[K12] Jurassic World: Κυριαρχία (Jurassic World: Dominion)|": {
       "id": 507086,
       "vote_average": 6.561,
-      "vote_count": 7517,
+      "vote_count": 7518,
       "trailer": "DtQycgMD4HQ"
     },
     "[K12] Ο Άρχοντας των Δαχτυλιδιών: Οι Δύο Πύργοι (The Lord of the Rings: The Two Towers)|": {
       "id": 121,
       "vote_average": 8.435,
-      "vote_count": 25360,
+      "vote_count": 25373,
       "trailer": "nuTU5XcZTLA"
     },
     "[K12] Ο Οίκος Gucci (House of Gucci)|": {
       "id": 644495,
-      "vote_average": 6.558,
-      "vote_count": 3636,
+      "vote_average": 6.559,
+      "vote_count": 3638,
       "trailer": "eGNnpVKxV6s"
     },
     "[K12] Ο Δρόμος της Εξιλέωσης (Desperation Road)|": {
