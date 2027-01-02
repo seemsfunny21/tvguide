@@ -1,31 +1,7 @@
 {
-  "at": 1798869787070,
-  "schedule_at": 1798869775411,
+  "at": 1798897058323,
+  "schedule_at": 1798897043401,
   "movies": {
-    "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
-      "id": 166428,
-      "vote_average": 7.745,
-      "vote_count": 7472,
-      "trailer": "5DEdq57E5ls"
-    },
-    "[K] Τομ και Τζέρι Εναντίον Πειρατών (Tom and Jerry: Shiver me Whiskers)|": {
-      "id": 60293,
-      "vote_average": 6.85,
-      "vote_count": 183,
-      "trailer": null
-    },
-    "[K8] Αστερίξ και Οβελίξ: Επιχείρηση Κλεοπάτρα (Asterix & Obelix: Mission Cleopatra)|": {
-      "id": 2899,
-      "vote_average": 7.365,
-      "vote_count": 3927,
-      "trailer": "_MPJs0vD_oQ"
-    },
-    "[K] Garfield 2 (Garfield: A Tail of Two Kitties)|": {
-      "id": 9513,
-      "vote_average": 5.607,
-      "vote_count": 2427,
-      "trailer": null
-    },
     "[K] Η Οικογένεια Άνταμς 2 (The Addams Family 2)|": {
       "id": 639721,
       "vote_average": 6.917,
@@ -58,9 +34,15 @@
     },
     "[K12] Ο Λαβύρινθος: Πύρινες Δοκιμασίες (Maze Runner: The Scorch Trials)|": {
       "id": 294254,
-      "vote_average": 6.724,
-      "vote_count": 11472,
+      "vote_average": 6.723,
+      "vote_count": 11473,
       "trailer": "SDofO3P2HpE"
+    },
+    "[K] Πώς να Εκπαιδεύσετε τον Δράκο σας 3 (How to Train your Dragon: The Hidden World)|": {
+      "id": 166428,
+      "vote_average": 7.7,
+      "vote_count": 7472,
+      "trailer": "5DEdq57E5ls"
     },
     "[K8] Οι Προστάτες του Χρόνου (Guardians of Time)|": {
       "id": 913740,
@@ -119,7 +101,7 @@
     "[K12] Ο Λαβύρινθος: Η Τελική Δοκιμασία (Maze Runner: The Death Cure)|": {
       "id": 336843,
       "vote_average": 7.06,
-      "vote_count": 8758,
+      "vote_count": 8759,
       "trailer": "Ww1GiTIJF_Y"
     },
     "[K8] Ο Φίλος μου ο Πιγκουίνος (My Penguin Friend)|": {
@@ -143,7 +125,7 @@
     "[K12] Ο Άρχοντας των Δαχτυλιδιών: Οι Δύο Πύργοι (The Lord of the Rings: The Two Towers)|": {
       "id": 121,
       "vote_average": 8.435,
-      "vote_count": 25373,
+      "vote_count": 25376,
       "trailer": "nuTU5XcZTLA"
     },
     "[K12] Ο Οίκος Gucci (House of Gucci)|": {
